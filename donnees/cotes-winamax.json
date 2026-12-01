@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T15:40:03.587Z",
+ "maj": "2026-12-01T16:10:03.815Z",
  "ligues": {
   "0": [
    {
@@ -23,8 +23,8 @@
     "home": "Brentford",
     "away": "Arsenal",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.06,
-    "coteOui": 5.6
+    "coteNon": 1.05,
+    "coteOui": 5.7
    },
    {
     "id": 72221442,
@@ -39,8 +39,8 @@
     "home": "Coventry City",
     "away": "Ipswich",
     "start": "2026-12-01T20:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.5
+    "coteNon": 1.1,
+    "coteOui": 5
    },
    {
     "id": 72221446,
@@ -48,7 +48,7 @@
     "away": "Nottingham Forest",
     "start": "2026-12-02T19:30:00.000Z",
     "coteNon": 1.08,
-    "coteOui": 5
+    "coteOui": 4.9
    },
    {
     "id": 72221448,
@@ -79,11 +79,28 @@
     "home": "Tottenham",
     "away": "Fulham",
     "start": "2026-12-03T20:00:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.2
+    "coteNon": 1.08,
+    "coteOui": 5
    }
   ],
-  "1": [],
+  "1": [
+   {
+    "id": 72478918,
+    "home": "FC Barcelona",
+    "away": "Atlético Madrid",
+    "start": "2026-12-02T20:30:00.000Z",
+    "coteNon": 1.12,
+    "coteOui": 4.3
+   },
+   {
+    "id": 72478922,
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "start": "2026-12-02T18:00:00.000Z",
+    "coteNon": 1.13,
+    "coteOui": 4.2
+   }
+  ],
   "2": []
  }
 }
