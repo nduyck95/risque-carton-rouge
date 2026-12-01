@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T10:10:04.398Z",
+ "maj": "2026-12-01T10:40:04.811Z",
  "ligues": {
   "0": [
    {
@@ -16,7 +16,7 @@
     "away": "Brighton",
     "start": "2026-12-02T20:15:00.000Z",
     "coteNon": 1.1,
-    "coteOui": 4.7
+    "coteOui": 4.6
    },
    {
     "id": 72221436,
@@ -47,8 +47,8 @@
     "home": "Hull City",
     "away": "Nottingham Forest",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.2
+    "coteNon": 1.08,
+    "coteOui": 5
    },
    {
     "id": 72221448,
@@ -80,7 +80,7 @@
     "away": "Fulham",
     "start": "2026-12-03T20:00:00.000Z",
     "coteNon": 1.07,
-    "coteOui": 5.4
+    "coteOui": 5.3
    }
   ],
   "1": [],
