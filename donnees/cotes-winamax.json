@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T17:10:03.689Z",
+ "maj": "2026-12-02T07:40:05.161Z",
  "ligues": {
   "0": [
    {
@@ -7,16 +7,16 @@
     "home": "Aston Villa",
     "away": "Everton",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.06,
-    "coteOui": 5.4
+    "coteNon": 1.1,
+    "coteOui": 5
    },
    {
     "id": 72221434,
     "home": "Bournemouth",
     "away": "Brighton",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 4.6
+    "coteNon": 1.12,
+    "coteOui": 4.8
    },
    {
     "id": 72221436,
@@ -24,54 +24,46 @@
     "away": "Arsenal",
     "start": "2026-12-02T20:15:00.000Z",
     "coteNon": 1.07,
-    "coteOui": 5.3
+    "coteOui": 5.8
    },
    {
     "id": 72221442,
     "home": "Chelsea",
     "away": "Crystal Palace",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.3
-   },
-   {
-    "id": 72221444,
-    "home": "Coventry City",
-    "away": "Ipswich",
-    "start": "2026-12-01T20:00:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 5
+    "coteNon": 1.14,
+    "coteOui": 4.4
    },
    {
     "id": 72221446,
     "home": "Hull City",
     "away": "Nottingham Forest",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 4.9
+    "coteNon": 1.1,
+    "coteOui": 5
    },
    {
     "id": 72221448,
     "home": "Liverpool",
     "away": "Sunderland",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5
+    "coteNon": 1.1,
+    "coteOui": 5.1
    },
    {
     "id": 72221450,
     "home": "Manchester City",
     "away": "Leeds",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.09,
-    "coteOui": 4.8
+    "coteNon": 1.11,
+    "coteOui": 4.9
    },
    {
     "id": 72221452,
     "home": "Newcastle",
     "away": "Manchester United",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.12,
+    "coteNon": 1.14,
     "coteOui": 4.3
    },
    {
@@ -90,15 +82,15 @@
     "away": "Atlético Madrid",
     "start": "2026-12-02T20:30:00.000Z",
     "coteNon": 1.12,
-    "coteOui": 4.3
+    "coteOui": 4.7
    },
    {
     "id": 72478922,
     "home": "Real Sociedad",
     "away": "Real Madrid",
     "start": "2026-12-02T18:00:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.4
+    "coteNon": 1.13,
+    "coteOui": 4.6
    }
   ],
   "2": []
