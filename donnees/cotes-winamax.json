@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T07:40:05.161Z",
+ "maj": "2026-12-02T15:40:04.624Z",
  "ligues": {
   "0": [
    {
@@ -8,23 +8,23 @@
     "away": "Everton",
     "start": "2026-12-02T20:15:00.000Z",
     "coteNon": 1.1,
-    "coteOui": 5
+    "coteOui": 5.2
    },
    {
     "id": 72221434,
     "home": "Bournemouth",
     "away": "Brighton",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.8
+    "coteNon": 1.13,
+    "coteOui": 4.5
    },
    {
     "id": 72221436,
     "home": "Brentford",
     "away": "Arsenal",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.8
+    "coteNon": 1.08,
+    "coteOui": 5.6
    },
    {
     "id": 72221442,
@@ -39,16 +39,16 @@
     "home": "Hull City",
     "away": "Nottingham Forest",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 5
+    "coteNon": 1.11,
+    "coteOui": 4.8
    },
    {
     "id": 72221448,
     "home": "Liverpool",
     "away": "Sunderland",
     "start": "2026-12-02T19:30:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 5.1
+    "coteNon": 1.09,
+    "coteOui": 5.4
    },
    {
     "id": 72221450,
@@ -63,8 +63,8 @@
     "home": "Newcastle",
     "away": "Manchester United",
     "start": "2026-12-02T20:15:00.000Z",
-    "coteNon": 1.14,
-    "coteOui": 4.3
+    "coteNon": 1.15,
+    "coteOui": 4.2
    },
    {
     "id": 72221454,
@@ -81,16 +81,16 @@
     "home": "FC Barcelona",
     "away": "Atlético Madrid",
     "start": "2026-12-02T20:30:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.7
+    "coteNon": 1.13,
+    "coteOui": 4.5
    },
    {
     "id": 72478922,
     "home": "Real Sociedad",
     "away": "Real Madrid",
     "start": "2026-12-02T18:00:00.000Z",
-    "coteNon": 1.13,
-    "coteOui": 4.6
+    "coteNon": 1.14,
+    "coteOui": 4.3
    }
   ],
   "2": []
