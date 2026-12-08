@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-07T17:15:21.291Z",
+ "misAJour": "2026-12-08T00:00:04.985Z",
  "ligues": [
   {
    "il": 0,
@@ -28210,7 +28210,7 @@
      "away": "Málaga",
      "homeCourt": "Sevilla",
      "awayCourt": "Málaga",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Séville",
      "awayEq": null,
@@ -28265,8 +28265,13 @@
       "edgeNon": 0.0031032696758475087,
       "edgeOui": -0.35024167336216605
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-08T00:00:04.073Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -46547,7 +46552,7 @@
      "away": "Sassuolo",
      "homeCourt": "Venezia",
      "awayCourt": "Sassuolo",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Venise",
      "awayEq": "Sassuolo",
@@ -46557,18 +46562,18 @@
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8287769198437512,
-      "cote": 1.2065973074980532,
-      "coteRouge": 5.840334136539624,
+      "pNo": 0.8193691338492828,
+      "cote": 1.220451147948591,
+      "coteRouge": 5.536152382536916,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9714722456436575,
-       "classement": 1.0979578532318366,
+       "classement": 1.1582847233285845,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -46601,15 +46606,20 @@
      "valueBet": {
       "mise": "Rouge",
       "cote": 7.25,
-      "coteEquitable": 5.840334136539624,
-      "edge": 0.2413673311328035,
+      "coteEquitable": 5.536152382536916,
+      "edge": 0.3095737795926998,
       "interessant": true,
       "source": "Winamax",
-      "edgeNon": -0.04690654217968615,
-      "edgeOui": 0.2413673311328035
+      "edgeNon": -0.05772549607332489,
+      "edgeOui": 0.3095737795926998
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-08T00:00:04.659Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -46619,7 +46629,7 @@
      "away": "Cagliari",
      "homeCourt": "Fiorentina",
      "awayCourt": "Cagliari",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Fiorentina",
      "awayEq": "Cagliari",
@@ -46680,8 +46690,13 @@
       "edgeNon": -0.055206243370631514,
       "edgeOui": 0.027401280898060376
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-08T00:00:04.865Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
