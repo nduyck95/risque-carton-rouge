@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-09T07:05:32.488Z",
+ "misAJour": "2026-12-09T19:07:32.072Z",
  "ligues": [
   {
    "il": 0,
@@ -9081,8 +9081,33 @@
       "label": null,
       "mult": 1
      },
-     "cotes": null,
-     "valueBet": null,
+     "cotes": {
+      "source": "Winamax",
+      "coteNon": 1.08,
+      "sourceNon": "Winamax",
+      "coteOui": 5,
+      "sourceOui": "Winamax",
+      "marge": 0.12592592592592577,
+      "parSite": [
+       {
+        "source": "Winamax",
+        "coteNon": 1.08,
+        "coteOui": 5,
+        "lu": "2026-12-09T18:40:04.634Z"
+       }
+      ],
+      "maj": "2026-12-09T19:07:26.585Z"
+     },
+     "valueBet": {
+      "mise": "Pas de rouge",
+      "cote": 1.08,
+      "coteEquitable": 1.1245490245594585,
+      "edge": -0.03961501329558348,
+      "interessant": false,
+      "source": "Winamax",
+      "edgeNon": -0.03961501329558348,
+      "edgeOui": -0.44622679029822443
+     },
      "resultat": null,
      "fige": false,
      "majArbitre": null
@@ -9122,8 +9147,33 @@
       "label": null,
       "mult": 1
      },
-     "cotes": null,
-     "valueBet": null,
+     "cotes": {
+      "source": "Winamax",
+      "coteNon": 1.07,
+      "sourceNon": "Winamax",
+      "coteOui": 5.2,
+      "sourceOui": "Winamax",
+      "marge": 0.12688713156002862,
+      "parSite": [
+       {
+        "source": "Winamax",
+        "coteNon": 1.07,
+        "coteOui": 5.2,
+        "lu": "2026-12-09T18:40:04.634Z"
+       }
+      ],
+      "maj": "2026-12-09T19:07:27.085Z"
+     },
+     "valueBet": {
+      "mise": "Pas de rouge",
+      "cote": 1.07,
+      "coteEquitable": 1.0970124958649219,
+      "edge": -0.02462369021933919,
+      "interessant": false,
+      "source": "Winamax",
+      "edgeNon": -0.02462369021933919,
+      "edgeOui": -0.5401465522050806
+     },
      "resultat": null,
      "fige": false,
      "majArbitre": null
@@ -22584,7 +22634,7 @@
      "away": "Athletic Club",
      "homeCourt": "Rayo",
      "awayCourt": "Athletic",
-     "statut": "a_venir",
+     "statut": "en_cours",
      "score": "0-0",
      "homeEq": "Rayo Vallecano",
      "awayEq": "Athletic Bilbao",
