@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-09T19:07:32.072Z",
+ "misAJour": "2026-12-09T22:22:47.002Z",
  "ligues": [
   {
    "il": 0,
@@ -9093,10 +9093,10 @@
         "source": "Winamax",
         "coteNon": 1.08,
         "coteOui": 5,
-        "lu": "2026-12-09T18:40:04.634Z"
+        "lu": "2026-12-09T21:10:03.696Z"
        }
       ],
-      "maj": "2026-12-09T19:07:26.585Z"
+      "maj": "2026-12-09T22:22:33.294Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -9159,10 +9159,10 @@
         "source": "Winamax",
         "coteNon": 1.07,
         "coteOui": 5.2,
-        "lu": "2026-12-09T18:40:04.634Z"
+        "lu": "2026-12-09T21:10:03.696Z"
        }
       ],
-      "maj": "2026-12-09T19:07:27.085Z"
+      "maj": "2026-12-09T22:22:34.636Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -28423,18 +28423,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.7738927704377964,
-      "cote": 1.2921686804675707,
-      "coteRouge": 4.422680344791422,
+      "pNo": 0.767550016745512,
+      "cote": 1.3028466916593904,
+      "coteRouge": 4.302000740112735,
       "pBase": 0.7912280701754386,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0636034525259166,
-       "classement": 1.0182691927366034,
+       "classement": 1.0468336517080166,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
