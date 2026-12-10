@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T19:40:04.021Z",
+ "maj": "2026-12-10T20:10:06.167Z",
  "ligues": {
   "0": [
    {
@@ -65,8 +65,8 @@
     "home": "Elche",
     "away": "Sevilla FC",
     "start": "2026-12-11T20:00:00.000Z",
-    "coteNon": 1.15,
-    "coteOui": 3.85
+    "coteNon": 1.18,
+    "coteOui": 3.95
    }
   ],
   "2": [
@@ -123,8 +123,8 @@
     "home": "Udinese",
     "away": "Frosinone",
     "start": "2026-12-11T19:45:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.1
+    "coteNon": 1.09,
+    "coteOui": 5.2
    }
   ]
  }
