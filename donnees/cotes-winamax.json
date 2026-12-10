@@ -1,7 +1,15 @@
 {
- "maj": "2026-12-10T12:10:06.267Z",
+ "maj": "2026-12-10T14:10:04.177Z",
  "ligues": {
   "0": [
+   {
+    "id": 72221476,
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "start": "2026-12-13T14:00:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 5.5
+   },
    {
     "id": 72221488,
     "home": "Ipswich",
