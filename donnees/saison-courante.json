@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-09T22:22:47.002Z",
+ "misAJour": "2026-12-10T10:47:12.780Z",
  "ligues": [
   {
    "il": 0,
@@ -9093,10 +9093,10 @@
         "source": "Winamax",
         "coteNon": 1.08,
         "coteOui": 5,
-        "lu": "2026-12-09T21:10:03.696Z"
+        "lu": null
        }
       ],
-      "maj": "2026-12-09T22:22:33.294Z"
+      "maj": "2026-12-10T10:46:52.577Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -9159,10 +9159,10 @@
         "source": "Winamax",
         "coteNon": 1.07,
         "coteOui": 5.2,
-        "lu": "2026-12-09T21:10:03.696Z"
+        "lu": null
        }
       ],
-      "maj": "2026-12-09T22:22:34.636Z"
+      "maj": "2026-12-10T10:46:54.250Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
