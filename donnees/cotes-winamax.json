@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T09:10:03.543Z",
+ "maj": "2026-12-11T09:40:03.665Z",
  "ligues": {
   "0": [
    {
@@ -108,7 +108,7 @@
     "away": "Torino",
     "start": "2026-12-13T14:00:00.000Z",
     "coteNon": null,
-    "coteOui": 9
+    "coteOui": 9.5
    },
    {
     "id": 71945478,
@@ -139,8 +139,8 @@
     "home": "Parma",
     "away": "Fiorentina",
     "start": "2026-12-13T17:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.1
+    "coteNon": 1.09,
+    "coteOui": 4.8
    },
    {
     "id": 71945486,
