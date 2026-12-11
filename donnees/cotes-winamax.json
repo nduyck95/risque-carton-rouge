@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T21:40:03.997Z",
+ "maj": "2026-12-11T08:10:04.241Z",
  "ligues": {
   "0": [
    {
@@ -15,8 +15,8 @@
     "home": "Brighton",
     "away": "Everton",
     "start": "2026-12-13T14:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5
+    "coteNon": 1.09,
+    "coteOui": 4.9
    },
    {
     "id": 72221480,
@@ -24,7 +24,7 @@
     "away": "Aston Villa",
     "start": "2026-12-13T16:30:00.000Z",
     "coteNon": 1.05,
-    "coteOui": 5.9
+    "coteOui": 6
    },
    {
     "id": 72221482,
@@ -33,6 +33,14 @@
     "start": "2026-12-13T19:00:00.000Z",
     "coteNon": 1.08,
     "coteOui": 4.9
+   },
+   {
+    "id": 72221484,
+    "home": "Fulham",
+    "away": "Brentford",
+    "start": "2026-12-12T15:00:00.000Z",
+    "coteNon": 1.08,
+    "coteOui": 5
    },
    {
     "id": 72221488,
@@ -47,8 +55,16 @@
     "home": "Liverpool",
     "away": "Leeds",
     "start": "2026-12-12T15:00:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.2
+    "coteNon": 1.08,
+    "coteOui": 5
+   },
+   {
+    "id": 72221492,
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "start": "2026-12-12T17:30:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 5.5
    },
    {
     "id": 72221494,
@@ -56,7 +72,7 @@
     "away": "Nottingham Forest",
     "start": "2026-12-13T14:00:00.000Z",
     "coteNon": 1.07,
-    "coteOui": 5.2
+    "coteOui": 5.3
    }
   ],
   "1": [
@@ -65,7 +81,7 @@
     "home": "Elche",
     "away": "Sevilla FC",
     "start": "2026-12-11T20:00:00.000Z",
-    "coteNon": 1.18,
+    "coteNon": 1.17,
     "coteOui": 3.95
    }
   ],
@@ -75,16 +91,16 @@
     "home": "Cagliari",
     "away": "Venecia",
     "start": "2026-12-12T14:00:00.000Z",
-    "coteNon": 1.05,
-    "coteOui": 5.9
+    "coteNon": 1.03,
+    "coteOui": 6.5
    },
    {
     "id": 71945470,
     "home": "Como",
     "away": "Bolonia",
     "start": "2026-12-12T19:45:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.4
+    "coteNon": 1.06,
+    "coteOui": 5.5
    },
    {
     "id": 71945472,
@@ -92,7 +108,7 @@
     "away": "Torino",
     "start": "2026-12-13T14:00:00.000Z",
     "coteNon": null,
-    "coteOui": 9.5
+    "coteOui": 9
    },
    {
     "id": 71945478,
@@ -111,20 +127,28 @@
     "coteOui": 5.6
    },
    {
+    "id": 71945482,
+    "home": "Nápoles",
+    "away": "AC Milan",
+    "start": "2026-12-13T19:45:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 5.6
+   },
+   {
     "id": 71945484,
     "home": "Parma",
     "away": "Fiorentina",
     "start": "2026-12-13T17:00:00.000Z",
-    "coteNon": 1.09,
-    "coteOui": 4.8
+    "coteNon": 1.08,
+    "coteOui": 5.1
    },
    {
     "id": 71945486,
     "home": "Udinese",
     "away": "Frosinone",
     "start": "2026-12-11T19:45:00.000Z",
-    "coteNon": 1.09,
-    "coteOui": 5.2
+    "coteNon": 1.08,
+    "coteOui": 5.6
    }
   ]
  }
