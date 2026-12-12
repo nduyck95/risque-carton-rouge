@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T13:40:12.892Z",
+ "maj": "2026-12-12T14:10:05.180Z",
  "ligues": {
   "0": [
    {
@@ -7,16 +7,16 @@
     "home": "Arsenal",
     "away": "Bournemouth",
     "start": "2026-12-13T14:00:00.000Z",
-    "coteNon": 1.05,
-    "coteOui": 5.7
+    "coteNon": 1.07,
+    "coteOui": 5.8
    },
    {
     "id": 72221478,
     "home": "Brighton",
     "away": "Everton",
     "start": "2026-12-13T14:00:00.000Z",
-    "coteNon": 1.09,
-    "coteOui": 4.9
+    "coteNon": 1.11,
+    "coteOui": 5
    },
    {
     "id": 72221480,
@@ -40,31 +40,31 @@
     "away": "Brentford",
     "start": "2026-12-12T15:00:00.000Z",
     "coteNon": 1.09,
-    "coteOui": 4.8
+    "coteOui": 5.4
    },
    {
     "id": 72221488,
     "home": "Ipswich",
     "away": "Newcastle",
     "start": "2026-12-12T15:00:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 4.6
+    "coteNon": 1.14,
+    "coteOui": 4.4
    },
    {
     "id": 72221490,
     "home": "Liverpool",
     "away": "Leeds",
     "start": "2026-12-12T15:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5
+    "coteNon": 1.12,
+    "coteOui": 4.7
    },
    {
     "id": 72221492,
     "home": "Manchester City",
     "away": "Chelsea",
     "start": "2026-12-12T17:30:00.000Z",
-    "coteNon": 1.06,
-    "coteOui": 5.6
+    "coteNon": 1.08,
+    "coteOui": 5.5
    },
    {
     "id": 72221494,
@@ -73,57 +73,97 @@
     "start": "2026-12-13T14:00:00.000Z",
     "coteNon": 1.07,
     "coteOui": 5.3
+   },
+   {
+    "id": 75807060,
+    "home": "Hull City",
+    "away": "Tottenham",
+    "start": "2026-12-14T20:00:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 5.6
    }
   ],
   "1": [
    {
-    "id": 72478772,
-    "home": "Elche",
-    "away": "Sevilla FC",
-    "start": "2026-12-11T20:00:00.000Z",
-    "coteNon": 1.17,
+    "id": 72478770,
+    "home": "Deportivo de A Coruña",
+    "away": "Athletic Bilbao",
+    "start": "2026-12-13T15:15:00.000Z",
+    "coteNon": 1.11,
+    "coteOui": 4.4
+   },
+   {
+    "id": 72478780,
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "start": "2026-12-13T20:00:00.000Z",
+    "coteNon": 1.11,
+    "coteOui": 4.4
+   },
+   {
+    "id": 72478782,
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "start": "2026-12-13T17:30:00.000Z",
+    "coteNon": 1.15,
     "coteOui": 3.95
+   },
+   {
+    "id": 72478784,
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "start": "2026-12-12T15:15:00.000Z",
+    "coteNon": 1.16,
+    "coteOui": 4
    }
   ],
   "2": [
    {
-    "id": 71945468,
-    "home": "Cagliari",
-    "away": "Venecia",
-    "start": "2026-12-12T14:00:00.000Z",
-    "coteNon": 1.03,
-    "coteOui": 6.5
+    "id": 71945466,
+    "home": "Atalanta Bérgamo",
+    "away": "Génova",
+    "start": "2026-12-14T17:30:00.000Z",
+    "coteNon": 1.04,
+    "coteOui": 6
    },
    {
     "id": 71945470,
     "home": "Como",
     "away": "Bolonia",
     "start": "2026-12-12T19:45:00.000Z",
-    "coteNon": 1.06,
-    "coteOui": 5.5
+    "coteNon": 1.08,
+    "coteOui": 5.7
    },
    {
     "id": 71945472,
     "home": "Inter Milán",
     "away": "Torino",
     "start": "2026-12-13T14:00:00.000Z",
-    "coteNon": null,
+    "coteNon": 1.02,
     "coteOui": 9.5
+   },
+   {
+    "id": 71945476,
+    "home": "Juventus Turín",
+    "away": "Monza",
+    "start": "2026-12-14T19:45:00.000Z",
+    "coteNon": 1.03,
+    "coteOui": 6.5
    },
    {
     "id": 71945478,
     "home": "Lazio",
     "away": "Roma",
     "start": "2026-12-13T11:30:00.000Z",
-    "coteNon": 1.33,
-    "coteOui": 2.65
+    "coteNon": 1.36,
+    "coteOui": 2.7
    },
    {
     "id": 71945480,
     "home": "Lecce",
     "away": "Sassuolo",
     "start": "2026-12-12T17:00:00.000Z",
-    "coteNon": 1.06,
+    "coteNon": 1.08,
     "coteOui": 5.6
    },
    {
@@ -139,16 +179,8 @@
     "home": "Parma",
     "away": "Fiorentina",
     "start": "2026-12-13T17:00:00.000Z",
-    "coteNon": 1.09,
-    "coteOui": 4.8
-   },
-   {
-    "id": 71945486,
-    "home": "Udinese",
-    "away": "Frosinone",
-    "start": "2026-12-11T19:45:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.6
+    "coteNon": 1.1,
+    "coteOui": 4.7
    }
   ]
  }
