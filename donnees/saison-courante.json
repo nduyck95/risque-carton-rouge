@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-13T03:15:47.768Z",
+ "misAJour": "2026-12-13T18:22:57.163Z",
  "ligues": [
   {
    "il": 0,
@@ -9296,7 +9296,7 @@
      "away": "AFC Bournemouth",
      "homeCourt": "Arsenal",
      "awayCourt": "Bournemouth",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Arsenal",
      "awayEq": "Bournemouth",
@@ -9306,18 +9306,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8944015923364087,
-      "cote": 1.118065987995103,
-      "coteRouge": 9.469839764873505,
+      "pNo": 0.8947671127286043,
+      "cote": 1.117609248009224,
+      "coteRouge": 9.50273270960436,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.860729545639844,
-       "classement": 0.999004568245194,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -9344,15 +9344,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.14,
-      "coteEquitable": 1.118065987995103,
-      "edge": 0.01961781526350581,
-      "interessant": false,
+      "coteEquitable": 1.117609248009224,
+      "edge": 0.02003450851060884,
+      "interessant": true,
       "source": "Unibet",
-      "edgeNon": 0.01961781526350581,
-      "edgeOui": -0.5142473247474801
+      "edgeNon": 0.02003450851060884,
+      "edgeOui": -0.51592871855158
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:49.166Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -9362,7 +9367,7 @@
      "away": "Everton",
      "homeCourt": "Brighton",
      "awayCourt": "Everton",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Brighton",
      "awayEq": "Everton",
@@ -9372,18 +9377,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8824842192150927,
-      "cote": 1.1331647390697017,
-      "coteRouge": 8.509495433896918,
+      "pNo": 0.8832968778615364,
+      "cote": 1.132122194772161,
+      "coteRouge": 8.568751046896073,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9611948053809519,
-       "classement": 0.9955465943072397,
+       "classement": 0.9886620759693807,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 10
      },
      "derby": {
       "est": false,
@@ -9410,15 +9415,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.15,
-      "coteEquitable": 1.1331647390697017,
-      "edge": 0.014856852097356432,
+      "coteEquitable": 1.132122194772161,
+      "edge": 0.015791409540766743,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.014856852097356432,
-      "edgeOui": -0.4829305645464077
+      "edgeNon": 0.015791409540766743,
+      "edgeOui": -0.48650626259076024
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:49.358Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -9428,7 +9438,7 @@
      "away": "Nottingham Forest",
      "homeCourt": "Sunderland",
      "awayCourt": "Nottm Forest",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Sunderland",
      "awayEq": "Nottingham Forest",
@@ -9438,18 +9448,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8871986252211278,
-      "cote": 1.1271433155689994,
-      "coteRouge": 8.865140180785287,
+      "pNo": 0.8875882286441337,
+      "cote": 1.1266485603663141,
+      "coteRouge": 8.895865512467203,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9036580963501482,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -9476,15 +9486,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.13,
-      "coteEquitable": 1.1271433155689994,
-      "edge": 0.002534446499874221,
+      "coteEquitable": 1.1266485603663141,
+      "edge": 0.0029746983678708983,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.002534446499874221,
-      "edgeOui": -0.4585534010614135
+      "edgeNon": 0.0029746983678708983,
+      "edgeOui": -0.46042349749184164
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:49.657Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -9504,18 +9519,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8872111543266112,
-      "cote": 1.1271273981659924,
-      "coteRouge": 8.866124961468053,
+      "pNo": 0.8876007144754781,
+      "cote": 1.1266327118618236,
+      "coteRouge": 8.896853706261611,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9035577249882534,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -9542,12 +9557,12 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.13,
-      "coteEquitable": 1.1271273981659924,
-      "edge": 0.0025486043890705634,
+      "coteEquitable": 1.1266327118618236,
+      "edge": 0.002988807357290124,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.0025486043890705634,
-      "edgeOui": -0.458613540767734
+      "edgeNon": 0.002988807357290124,
+      "edgeOui": -0.4604834294822947
      },
      "resultat": null,
      "fige": false,
@@ -9592,18 +9607,18 @@
       "source": "Unibet",
       "coteNon": 1.14,
       "sourceNon": "Unibet",
-      "coteOui": 4.6,
+      "coteOui": 4.7,
       "sourceOui": "Unibet",
-      "marge": 0.09458428680396658,
+      "marge": 0.08995893990294901,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.14,
-        "coteOui": 4.6,
+        "coteOui": 4.7,
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:36.634Z"
+      "maj": "2026-12-13T18:22:50.324Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -9613,7 +9628,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": 0.016719908881143164,
-      "edgeOui": -0.502554018292332
+      "edgeOui": -0.49173997521173063
      },
      "resultat": null,
      "fige": false,
@@ -9656,30 +9671,30 @@
      },
      "cotes": {
       "source": "Unibet",
-      "coteNon": 1.14,
+      "coteNon": 1.15,
       "sourceNon": "Unibet",
-      "coteOui": 4.6,
+      "coteOui": 4.5,
       "sourceOui": "Unibet",
-      "marge": 0.09458428680396658,
+      "marge": 0.09178743961352653,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.14,
-        "coteOui": 4.6,
+        "coteNon": 1.15,
+        "coteOui": 4.5,
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:37.249Z"
+      "maj": "2026-12-13T18:22:50.859Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.14,
+      "cote": 1.15,
       "coteEquitable": 1.1435974871909174,
-      "edge": -0.0031457634624173503,
+      "edge": 0.005598571945806929,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.0031457634624173503,
-      "edgeOui": -0.4223942877832284
+      "edgeNon": 0.005598571945806929,
+      "edgeOui": -0.43495093370098425
      },
      "resultat": null,
      "fige": false,
@@ -28906,7 +28921,7 @@
      "away": "Valencia",
      "homeCourt": "Atlético",
      "awayCourt": "Valencia",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Atlético Madrid",
      "awayEq": "Valence",
@@ -28961,8 +28976,13 @@
       "edgeNon": 0.027218218006252126,
       "edgeOui": -0.40649234538415235
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:52.159Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -28972,7 +28992,7 @@
      "away": "Athletic Club",
      "homeCourt": "Deportivo",
      "awayCourt": "Athletic",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": null,
      "awayEq": "Athletic Bilbao",
@@ -29027,8 +29047,13 @@
       "edgeNon": -0.029842527640227545,
       "edgeOui": -0.24228085879603123
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": false,
+      "confirmeLe": null
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -29114,18 +29139,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8237748603843822,
-      "cote": 1.213923910634259,
-      "coteRouge": 5.674559272196915,
+      "pNo": 0.8287155707768532,
+      "cote": 1.2066866308093882,
+      "coteRouge": 5.838242299871957,
       "pBase": 0.7912280701754386,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9017571460375376,
-       "classement": 0.9360653404663006,
+       "classement": 0.9098214812430289,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 10
      },
      "derby": {
       "est": false,
@@ -29147,17 +29172,17 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:41.439Z"
+      "maj": "2026-12-13T18:22:53.222Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.21,
-      "coteEquitable": 1.213923910634259,
-      "edge": -0.003232418934897563,
+      "coteEquitable": 1.2066866308093882,
+      "edge": 0.002745840639992281,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.003232418934897563,
-      "edgeOui": -0.3479669834222141
+      "edgeNon": 0.002745840639992281,
+      "edgeOui": -0.36624761187435684
      },
      "resultat": null,
      "fige": false,
@@ -29200,30 +29225,30 @@
      },
      "cotes": {
       "source": "Unibet",
-      "coteNon": 1.28,
+      "coteNon": 1.29,
       "sourceNon": "Unibet",
-      "coteOui": 3.25,
+      "coteOui": 3.15,
       "sourceOui": "Unibet",
-      "marge": 0.08894230769230771,
+      "marge": 0.09265411590992967,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.28,
-        "coteOui": 3.25,
+        "coteNon": 1.29,
+        "coteOui": 3.15,
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:42.004Z"
+      "maj": "2026-12-13T18:22:53.776Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.28,
+      "cote": 1.29,
       "coteEquitable": 1.2884777122615434,
-      "edge": -0.006579634386273736,
+      "edge": 0.001181462220083418,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.006579634386273736,
-      "edgeOui": -0.2723563970661018
+      "edgeNon": 0.001181462220083418,
+      "edgeOui": -0.29474543100252937
      },
      "resultat": null,
      "fige": false,
@@ -47535,7 +47560,7 @@
      "away": "AS Roma",
      "homeCourt": "Lazio",
      "awayCourt": "AS Roma",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Lazio",
      "awayEq": "AS Roma",
@@ -47545,18 +47570,18 @@
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.7275833725099632,
-      "cote": 1.3744129371047529,
-      "coteRouge": 3.6708478818407415,
+      "pNo": 0.7417716305157831,
+      "cote": 1.3481238144746255,
+      "coteRouge": 3.8725412006333437,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0796728923876724,
-       "classement": 1.1582847233285845,
+       "classement": 1.0979578532318366,
        "derby": 1.357
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 3
      },
      "derby": {
       "est": true,
@@ -47583,15 +47608,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.47,
-      "coteEquitable": 1.3744129371047529,
-      "edge": 0.06954755758964581,
+      "coteEquitable": 1.3481238144746255,
+      "edge": 0.09040429685820106,
       "interessant": true,
       "source": "Unibet",
-      "edgeNon": 0.06954755758964581,
-      "edgeOui": -0.33802759519921055
+      "edgeNon": 0.09040429685820106,
+      "edgeOui": -0.3725050621533529
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:55.123Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -47601,7 +47631,7 @@
      "away": "Torino",
      "homeCourt": "Inter Milan",
      "awayCourt": "Torino",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Inter",
      "awayEq": "Torino",
@@ -47611,18 +47641,18 @@
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8822406498770525,
-      "cote": 1.1334775836268236,
-      "coteRouge": 8.491894689941335,
+      "pNo": 0.885484683436809,
+      "cote": 1.1293250111551627,
+      "coteRouge": 8.732456321230943,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8093753150751039,
-       "classement": 0.9063568200908185,
+       "classement": 0.8813885102418009,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -47649,15 +47679,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.11,
-      "coteEquitable": 1.1334775836268236,
-      "edge": -0.020712878636471643,
+      "coteEquitable": 1.1293250111551627,
+      "edge": -0.017112001385141906,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.020712878636471643,
-      "edgeOui": -0.39942731437296797
+      "edgeNon": -0.017112001385141906,
+      "edgeOui": -0.4159718855277258
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-13T18:22:55.386Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -47743,18 +47778,18 @@
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8666916506383174,
-      "cote": 1.153812892120861,
-      "coteRouge": 7.501405611788594,
+      "pNo": 0.8702767890816343,
+      "cote": 1.1490597158810325,
+      "coteRouge": 7.708720690156953,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.798391676968566,
-       "classement": 1.0401479361522523,
+       "classement": 1.0121746368766102,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -47763,30 +47798,30 @@
      },
      "cotes": {
       "source": "Unibet",
-      "coteNon": 1.12,
+      "coteNon": 1.11,
       "sourceNon": "Unibet",
-      "coteOui": 5,
+      "coteOui": 5.3,
       "sourceOui": "Unibet",
-      "marge": 0.09285714285714275,
+      "marge": 0.08958014618391963,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.12,
-        "coteOui": 5,
+        "coteNon": 1.11,
+        "coteOui": 5.3,
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:45.775Z"
+      "maj": "2026-12-13T18:22:56.083Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.12,
-      "coteEquitable": 1.153812892120861,
-      "edge": -0.02930535128508438,
+      "cote": 1.11,
+      "coteEquitable": 1.1490597158810325,
+      "edge": -0.03399276411938579,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.02930535128508438,
-      "edgeOui": -0.3334582531915872
+      "edgeNon": -0.03399276411938579,
+      "edgeOui": -0.3124669821326619
      },
      "resultat": null,
      "fige": false,
@@ -47842,7 +47877,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:46.331Z"
+      "maj": "2026-12-13T18:22:56.567Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -47908,7 +47943,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-13T03:15:47.072Z"
+      "maj": "2026-12-13T18:22:57.043Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
