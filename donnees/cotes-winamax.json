@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T23:10:04.394Z",
+ "maj": "2026-12-14T08:10:04.082Z",
  "ligues": {
   "0": [
    {
@@ -17,8 +17,8 @@
     "home": "Espanyol",
     "away": "Celta Vigo",
     "start": "2026-12-14T20:00:00.000Z",
-    "coteNon": 1.15,
-    "coteOui": 4.3
+    "coteNon": 1.16,
+    "coteOui": 4.1
    }
   ],
   "2": [
@@ -27,16 +27,16 @@
     "home": "Atalanta Bérgamo",
     "away": "Génova",
     "start": "2026-12-14T17:30:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.7
+    "coteNon": 1.07,
+    "coteOui": 5.8
    },
    {
     "id": 71945476,
     "home": "Juventus Turín",
     "away": "Monza",
     "start": "2026-12-14T19:45:00.000Z",
-    "coteNon": 1.05,
-    "coteOui": 6.75
+    "coteNon": 1.04,
+    "coteOui": 7.25
    }
   ]
  }
