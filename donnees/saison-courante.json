@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-13T20:04:11.922Z",
+ "misAJour": "2026-12-14T08:14:42.151Z",
  "ligues": [
   {
    "il": 0,
@@ -9580,7 +9580,7 @@
      "away": "Manchester United",
      "homeCourt": "C Palace",
      "awayCourt": "Man Utd",
-     "statut": "en_cours",
+     "statut": "termine",
      "score": "1-0",
      "homeEq": "Crystal Palace",
      "awayEq": "Manchester United",
@@ -9635,8 +9635,13 @@
       "edgeNon": 0.016719908881143164,
       "edgeOui": -0.49173997521173063
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-14T08:14:38.884Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -9675,21 +9680,27 @@
       "mult": 1
      },
      "cotes": {
-      "source": "Unibet",
+      "source": "Unibet + Winamax",
       "coteNon": 1.15,
       "sourceNon": "Unibet",
-      "coteOui": 4.5,
-      "sourceOui": "Unibet",
-      "marge": 0.09178743961352653,
+      "coteOui": 5.7,
+      "sourceOui": "Winamax",
+      "marge": 0.045003813882532384,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.15,
-        "coteOui": 4.5,
+        "coteOui": 4.4,
         "lu": null
+       },
+       {
+        "source": "Winamax",
+        "coteNon": 1.08,
+        "coteOui": 5.7,
+        "lu": "2026-12-14T08:10:04.082Z"
        }
       ],
-      "maj": "2026-12-13T20:04:09.717Z"
+      "maj": "2026-12-14T08:14:39.355Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -9699,7 +9710,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": 0.005598571945806929,
-      "edgeOui": -0.43495093370098425
+      "edgeOui": -0.2842711826879134
      },
      "resultat": null,
      "fige": false,
@@ -29126,8 +29137,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-14T08:14:41.837Z"
      },
      "fige": true,
      "majArbitre": null
@@ -29139,7 +29150,7 @@
      "away": "Osasuna",
      "homeCourt": "Real Madrid",
      "awayCourt": "Osasuna",
-     "statut": "en_cours",
+     "statut": "termine",
      "score": "0-0",
      "homeEq": "Real Madrid",
      "awayEq": "Osasuna",
@@ -29194,8 +29205,13 @@
       "edgeNon": 0.002745840639992281,
       "edgeOui": -0.36624761187435684
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-14T08:14:39.825Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -29234,31 +29250,37 @@
       "mult": 1
      },
      "cotes": {
-      "source": "Unibet",
-      "coteNon": 1.3,
+      "source": "Unibet + Winamax",
+      "coteNon": 1.29,
       "sourceNon": "Unibet",
-      "coteOui": 3.15,
-      "sourceOui": "Unibet",
-      "marge": 0.0866910866910866,
+      "coteOui": 4.1,
+      "sourceOui": "Winamax",
+      "marge": 0.019096237474002686,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.3,
+        "coteNon": 1.29,
         "coteOui": 3.15,
         "lu": null
+       },
+       {
+        "source": "Winamax",
+        "coteNon": 1.16,
+        "coteOui": 4.1,
+        "lu": "2026-12-14T08:10:04.082Z"
        }
       ],
-      "maj": "2026-12-13T20:04:10.551Z"
+      "maj": "2026-12-14T08:14:40.276Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.3,
+      "cote": 1.29,
       "coteEquitable": 1.2884777122615434,
-      "edge": 0.008942558826440683,
+      "edge": 0.001181462220083418,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.008942558826440683,
-      "edgeOui": -0.29474543100252937
+      "edgeNon": 0.001181462220083418,
+      "edgeOui": -0.08204960860646693
      },
      "resultat": null,
      "fige": false,
@@ -47770,8 +47792,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-14T08:14:42.032Z"
      },
      "fige": true,
      "majArbitre": null
@@ -47783,7 +47805,7 @@
      "away": "AC Milan",
      "homeCourt": "Napoli",
      "awayCourt": "Milan",
-     "statut": "en_cours",
+     "statut": "termine",
      "score": "0-0",
      "homeEq": "Naples",
      "awayEq": "AC Milan",
@@ -47838,8 +47860,13 @@
       "edgeNon": -0.03399276411938579,
       "edgeOui": -0.3124669821326619
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-14T08:14:40.768Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -47878,21 +47905,27 @@
       "mult": 1
      },
      "cotes": {
-      "source": "Unibet",
+      "source": "Unibet + Winamax",
       "coteNon": 1.14,
       "sourceNon": "Unibet",
-      "coteOui": 4.6,
-      "sourceOui": "Unibet",
-      "marge": 0.09458428680396658,
+      "coteOui": 5.8,
+      "sourceOui": "Winamax",
+      "marge": 0.04960677555958881,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.14,
         "coteOui": 4.6,
         "lu": null
+       },
+       {
+        "source": "Winamax",
+        "coteNon": 1.07,
+        "coteOui": 5.8,
+        "lu": "2026-12-14T08:10:04.082Z"
        }
       ],
-      "maj": "2026-12-13T20:04:11.394Z"
+      "maj": "2026-12-14T08:14:41.217Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -47902,7 +47935,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": -0.04312884950911944,
-      "edgeOui": -0.26105902829653604
+      "edgeOui": -0.06829181828693665
      },
      "resultat": null,
      "fige": false,
@@ -47944,31 +47977,37 @@
       "mult": 1
      },
      "cotes": {
-      "source": "Unibet",
-      "coteNon": 1.16,
+      "source": "Unibet + Winamax",
+      "coteNon": 1.15,
       "sourceNon": "Unibet",
-      "coteOui": 4.3,
-      "sourceOui": "Unibet",
-      "marge": 0.09462710505212524,
+      "coteOui": 7.25,
+      "sourceOui": "Winamax",
+      "marge": 0.007496251874063109,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.16,
-        "coteOui": 4.3,
+        "coteNon": 1.15,
+        "coteOui": 4.5,
         "lu": null
+       },
+       {
+        "source": "Winamax",
+        "coteNon": 1.04,
+        "coteOui": 7.25,
+        "lu": "2026-12-14T08:10:04.082Z"
        }
       ],
-      "maj": "2026-12-13T20:04:11.802Z"
+      "maj": "2026-12-14T08:14:41.663Z"
      },
      "valueBet": {
-      "mise": "Pas de rouge",
-      "cote": 1.16,
-      "coteEquitable": 1.1869772102829281,
-      "edge": -0.02272765647833963,
-      "interessant": false,
-      "source": "Unibet",
-      "edgeNon": -0.02272765647833963,
-      "edgeOui": -0.32264748029581036
+      "mise": "Rouge",
+      "cote": 7.25,
+      "coteEquitable": 6.348245374325731,
+      "edge": 0.14204785298962208,
+      "interessant": true,
+      "source": "Winamax",
+      "edgeNon": -0.031152418060422904,
+      "edgeOui": 0.14204785298962208
      },
      "resultat": null,
      "fige": false,
