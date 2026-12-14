@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T14:40:03.659Z",
+ "maj": "2026-12-14T15:10:03.677Z",
  "ligues": {
   "0": [
    {
@@ -17,8 +17,8 @@
     "home": "Espanyol",
     "away": "Celta Vigo",
     "start": "2026-12-14T20:00:00.000Z",
-    "coteNon": 1.16,
-    "coteOui": 4.1
+    "coteNon": 1.17,
+    "coteOui": 4
    }
   ],
   "2": [
