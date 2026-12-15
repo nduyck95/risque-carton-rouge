@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-14T22:57:08.983Z",
+ "misAJour": "2026-12-15T05:37:13.060Z",
  "ligues": [
   {
    "il": 0,
@@ -9715,8 +9715,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-15T05:37:12.545Z"
      },
      "fige": true,
      "majArbitre": null
@@ -29290,8 +29290,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-15T05:37:12.734Z"
      },
      "fige": true,
      "majArbitre": null
@@ -48027,8 +48027,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-15T05:37:12.939Z"
      },
      "fige": true,
      "majArbitre": null
