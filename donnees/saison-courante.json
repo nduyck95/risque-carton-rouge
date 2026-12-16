@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-15T05:37:13.060Z",
+ "misAJour": "2026-12-16T01:22:38.123Z",
  "ligues": [
   {
    "il": 0,
@@ -49674,34 +49674,34 @@
      "majArbitre": null
     },
     {
-     "id": "401875010",
-     "date": "2027-01-17T20:00Z",
-     "home": "AC Milan",
-     "away": "Torino",
-     "homeCourt": "Milan",
-     "awayCourt": "Torino",
+     "id": "401875129",
+     "date": "2027-01-15T17:30Z",
+     "home": "Parma",
+     "away": "Internazionale",
+     "homeCourt": "Parma",
+     "awayCourt": "Inter Milan",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "AC Milan",
-     "awayEq": "Torino",
+     "homeEq": "Parme",
+     "awayEq": "Inter",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8659165117051044,
-      "cote": 1.1548457460764519,
-      "coteRouge": 7.458039857977568,
+      "pNo": 0.9054584684103143,
+      "cote": 1.1044128857237034,
+      "coteRouge": 10.577361961302286,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 0.9215732378935949,
-       "classement": 0.9063568200908185,
+       "equipes": 0.7697690445358342,
+       "classement": 0.7650960377650223,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 16
      },
      "derby": {
       "est": false,
@@ -49716,7 +49716,7 @@
     },
     {
      "id": "401875030",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-15T19:45Z",
      "home": "Atalanta",
      "away": "AS Roma",
      "homeCourt": "Atalanta",
@@ -49757,7 +49757,7 @@
     },
     {
      "id": "401874846",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-16T14:00Z",
      "home": "Cagliari",
      "away": "Como",
      "homeCourt": "Cagliari",
@@ -49797,49 +49797,8 @@
      "majArbitre": null
     },
     {
-     "id": "401875059",
-     "date": "2027-01-17T20:00Z",
-     "home": "Juventus",
-     "away": "Genoa",
-     "homeCourt": "Juventus",
-     "awayCourt": "Genoa",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Juventus",
-     "awayEq": "Genoa",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.850977093296809,
-      "cote": 1.175119762772761,
-      "coteRouge": 6.710377767571671,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8686293157670143,
-       "classement": 1.0687406031041256,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 4
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401874796",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-16T17:00Z",
      "home": "Lazio",
      "away": "Bologna",
      "homeCourt": "Lazio",
@@ -49879,49 +49838,8 @@
      "majArbitre": null
     },
     {
-     "id": "401875048",
-     "date": "2027-01-17T20:00Z",
-     "home": "Lecce",
-     "away": "Udinese",
-     "homeCourt": "Lecce",
-     "awayCourt": "Udinese",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Lecce",
-     "awayEq": "Udinese",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8346631045677537,
-      "cote": 1.1980881801620658,
-      "coteRouge": 6.048256787365358,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.9902125548849522,
-       "classement": 1.0401479361522523,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 5
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401875092",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-16T19:45Z",
      "home": "Napoli",
      "away": "Fiorentina",
      "homeCourt": "Napoli",
@@ -49961,34 +49879,34 @@
      "majArbitre": null
     },
     {
-     "id": "401875129",
-     "date": "2027-01-17T20:00Z",
-     "home": "Parma",
-     "away": "Internazionale",
-     "homeCourt": "Parma",
-     "awayCourt": "Inter Milan",
+     "id": "401875048",
+     "date": "2027-01-17T11:30Z",
+     "home": "Lecce",
+     "away": "Udinese",
+     "homeCourt": "Lecce",
+     "awayCourt": "Udinese",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Parme",
-     "awayEq": "Inter",
+     "homeEq": "Lecce",
+     "awayEq": "Udinese",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.9054584684103143,
-      "cote": 1.1044128857237034,
-      "coteRouge": 10.577361961302286,
+      "pNo": 0.8346631045677537,
+      "cote": 1.1980881801620658,
+      "coteRouge": 6.048256787365358,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 0.7697690445358342,
-       "classement": 0.7650960377650223,
+       "equipes": 0.9902125548849522,
+       "classement": 1.0401479361522523,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 16
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -50003,7 +49921,7 @@
     },
     {
      "id": "401874818",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-17T14:00Z",
      "home": "Sassuolo",
      "away": "Monza",
      "homeCourt": "Sassuolo",
@@ -50043,8 +49961,90 @@
      "majArbitre": null
     },
     {
+     "id": "401875010",
+     "date": "2027-01-17T17:00Z",
+     "home": "AC Milan",
+     "away": "Torino",
+     "homeCourt": "Milan",
+     "awayCourt": "Torino",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "AC Milan",
+     "awayEq": "Torino",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8659165117051044,
+      "cote": 1.1548457460764519,
+      "coteRouge": 7.458039857977568,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.9215732378935949,
+       "classement": 0.9063568200908185,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 10
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401875059",
+     "date": "2027-01-17T19:45Z",
+     "home": "Juventus",
+     "away": "Genoa",
+     "homeCourt": "Juventus",
+     "awayCourt": "Genoa",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Juventus",
+     "awayEq": "Genoa",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.850977093296809,
+      "cote": 1.175119762772761,
+      "coteRouge": 6.710377767571671,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8686293157670143,
+       "classement": 1.0687406031041256,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 4
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
      "id": "401875132",
-     "date": "2027-01-17T20:00Z",
+     "date": "2027-01-18T19:45Z",
      "home": "Venezia",
      "away": "Frosinone",
      "homeCourt": "Venezia",
@@ -50084,49 +50084,8 @@
      "majArbitre": null
     },
     {
-     "id": "401874824",
-     "date": "2027-01-24T20:00Z",
-     "home": "AS Roma",
-     "away": "Udinese",
-     "homeCourt": "AS Roma",
-     "awayCourt": "Udinese",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "AS Roma",
-     "awayEq": "Udinese",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8748066207418249,
-      "cote": 1.1431097756804958,
-      "coteRouge": 7.987642844417432,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 1.019340244581901,
-       "classement": 0.7650960377650223,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 16
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401875024",
-     "date": "2027-01-24T20:00Z",
+     "date": "2027-01-22T19:45Z",
      "home": "Bologna",
      "away": "Atalanta",
      "homeCourt": "Bologna",
@@ -50166,131 +50125,8 @@
      "majArbitre": null
     },
     {
-     "id": "401874804",
-     "date": "2027-01-24T20:00Z",
-     "home": "Como",
-     "away": "Napoli",
-     "homeCourt": "Como",
-     "awayCourt": "Napoli",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Como",
-     "awayEq": "Naples",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8531857321696785,
-      "cote": 1.1720777344189384,
-      "coteRouge": 6.811327092239672,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8792794304124377,
-       "classement": 1.0401479361522523,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 5
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401875022",
-     "date": "2027-01-24T20:00Z",
-     "home": "Fiorentina",
-     "away": "Sassuolo",
-     "homeCourt": "Fiorentina",
-     "awayCourt": "Sassuolo",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Fiorentina",
-     "awayEq": "Sassuolo",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8118546965830848,
-      "cote": 1.231747508770691,
-      "coteRouge": 5.315040991398434,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 1.0118865303188505,
-       "classement": 1.1582847233285845,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 1
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401875061",
-     "date": "2027-01-24T20:00Z",
-     "home": "Frosinone",
-     "away": "AC Milan",
-     "homeCourt": "Frosinone",
-     "awayCourt": "Milan",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Frosinone",
-     "awayEq": "AC Milan",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8456934443712308,
-      "cote": 1.1824615724004994,
-      "coteRouge": 6.480606063204474,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.875492579490006,
-       "classement": 1.0979578532318366,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 3
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401875135",
-     "date": "2027-01-24T20:00Z",
+     "date": "2027-01-23T14:00Z",
      "home": "Genoa",
      "away": "Parma",
      "homeCourt": "Genoa",
@@ -50330,90 +50166,8 @@
      "majArbitre": null
     },
     {
-     "id": "401874856",
-     "date": "2027-01-24T20:00Z",
-     "home": "Internazionale",
-     "away": "Venezia",
-     "homeCourt": "Inter Milan",
-     "awayCourt": "Venezia",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Inter",
-     "awayEq": "Venise",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.9029848314034508,
-      "cote": 1.1074383148228137,
-      "coteRouge": 10.30766646562906,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.812863332418703,
-       "classement": 0.7434912658444301,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 17
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401875012",
-     "date": "2027-01-24T20:00Z",
-     "home": "Juventus",
-     "away": "Cagliari",
-     "homeCourt": "Juventus",
-     "awayCourt": "Cagliari",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Juventus",
-     "awayEq": "Cagliari",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": false,
-     "prediction": {
-      "pNo": 0.8497896111261374,
-      "cote": 1.1767618560019868,
-      "coteRouge": 6.657329146785833,
-      "pBase": 0.8394736842105263,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8996190024506798,
-       "classement": 1.0401479361522523,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 5
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401874790",
-     "date": "2027-01-24T20:00Z",
+     "date": "2027-01-23T14:00Z",
      "home": "Lecce",
      "away": "Torino",
      "homeCourt": "Lecce",
@@ -50453,8 +50207,254 @@
      "majArbitre": null
     },
     {
+     "id": "401874856",
+     "date": "2027-01-23T17:00Z",
+     "home": "Internazionale",
+     "away": "Venezia",
+     "homeCourt": "Inter Milan",
+     "awayCourt": "Venezia",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Inter",
+     "awayEq": "Venise",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.9029848314034508,
+      "cote": 1.1074383148228137,
+      "coteRouge": 10.30766646562906,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.812863332418703,
+       "classement": 0.7434912658444301,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 17
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401874824",
+     "date": "2027-01-23T19:45Z",
+     "home": "AS Roma",
+     "away": "Udinese",
+     "homeCourt": "AS Roma",
+     "awayCourt": "Udinese",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "AS Roma",
+     "awayEq": "Udinese",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8748066207418249,
+      "cote": 1.1431097756804958,
+      "coteRouge": 7.987642844417432,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.019340244581901,
+       "classement": 0.7650960377650223,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 16
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401875022",
+     "date": "2027-01-24T11:30Z",
+     "home": "Fiorentina",
+     "away": "Sassuolo",
+     "homeCourt": "Fiorentina",
+     "awayCourt": "Sassuolo",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Fiorentina",
+     "awayEq": "Sassuolo",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8118546965830848,
+      "cote": 1.231747508770691,
+      "coteRouge": 5.315040991398434,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.0118865303188505,
+       "classement": 1.1582847233285845,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 1
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401874804",
+     "date": "2027-01-24T14:00Z",
+     "home": "Como",
+     "away": "Napoli",
+     "homeCourt": "Como",
+     "awayCourt": "Napoli",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Como",
+     "awayEq": "Naples",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8531857321696785,
+      "cote": 1.1720777344189384,
+      "coteRouge": 6.811327092239672,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8792794304124377,
+       "classement": 1.0401479361522523,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 5
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401875061",
+     "date": "2027-01-24T17:00Z",
+     "home": "Frosinone",
+     "away": "AC Milan",
+     "homeCourt": "Frosinone",
+     "awayCourt": "Milan",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Frosinone",
+     "awayEq": "AC Milan",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8456934443712308,
+      "cote": 1.1824615724004994,
+      "coteRouge": 6.480606063204474,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.875492579490006,
+       "classement": 1.0979578532318366,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 3
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401875012",
+     "date": "2027-01-24T19:45Z",
+     "home": "Juventus",
+     "away": "Cagliari",
+     "homeCourt": "Juventus",
+     "awayCourt": "Cagliari",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Juventus",
+     "awayEq": "Cagliari",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": false,
+     "prediction": {
+      "pNo": 0.8497896111261374,
+      "cote": 1.1767618560019868,
+      "coteRouge": 6.657329146785833,
+      "pBase": 0.8394736842105263,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8996190024506798,
+       "classement": 1.0401479361522523,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 5
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
      "id": "401874863",
-     "date": "2027-01-24T20:00Z",
+     "date": "2027-01-25T19:45Z",
      "home": "Monza",
      "away": "Lazio",
      "homeCourt": "Monza",
