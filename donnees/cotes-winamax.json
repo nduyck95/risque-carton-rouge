@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T21:10:03.610Z",
+ "maj": "2026-12-16T21:40:03.870Z",
  "ligues": {
   "0": [
    {
@@ -15,8 +15,8 @@
     "home": "Brentford",
     "away": "Newcastle",
     "start": "2026-12-19T12:30:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.3
+    "coteNon": 1.09,
+    "coteOui": 4.7
    },
    {
     "id": 72221506,
