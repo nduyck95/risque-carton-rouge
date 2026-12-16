@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-16T12:52:16.090Z",
+ "misAJour": "2026-12-16T16:07:09.815Z",
  "ligues": [
   {
    "il": 0,
@@ -30117,70 +30117,29 @@
      "majArbitre": null
     },
     {
-     "id": "401882746",
-     "date": "2027-01-10T20:00Z",
-     "home": "Alavés",
-     "away": "Real Sociedad",
-     "homeCourt": "Alavés",
-     "awayCourt": "Real Sociedad",
+     "id": "401882742",
+     "date": "2027-01-08T20:00Z",
+     "home": "Elche",
+     "away": "Getafe",
+     "homeCourt": "Elche",
+     "awayCourt": "Getafe",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Alavés",
-     "awayEq": "Real Sociedad",
+     "homeEq": "Elche",
+     "awayEq": "Getafe",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.7639770923762532,
-      "cote": 1.3089397705494383,
-      "coteRouge": 4.236876878044985,
+      "pNo": 0.7374908146183959,
+      "cote": 1.355949091403173,
+      "coteRouge": 3.809390511597989,
       "pBase": 0.7912280701754386,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 1.022446338905132,
-       "classement": 1.1057107357541824,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 3
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401882745",
-     "date": "2027-01-10T20:00Z",
-     "home": "Athletic Club",
-     "away": "Villarreal",
-     "homeCourt": "Athletic",
-     "awayCourt": "Villarreal",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Athletic Bilbao",
-     "awayEq": "Villarreal",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.7637369029955059,
-      "cote": 1.3093514220379165,
-      "coteRouge": 4.232569591606507,
-      "pBase": 0.7912280701754386,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.9698070124758968,
+       "equipes": 1.0775413174981454,
        "classement": 1.1669129693345957,
        "derby": 1
       },
@@ -30200,7 +30159,7 @@
     },
     {
      "id": "401882744",
-     "date": "2027-01-10T20:00Z",
+     "date": "2027-01-09T13:00Z",
      "home": "Atlético Madrid",
      "away": "Racing Santander",
      "homeCourt": "Atlético",
@@ -30241,7 +30200,7 @@
     },
     {
      "id": "401882743",
-     "date": "2027-01-10T20:00Z",
+     "date": "2027-01-09T15:15Z",
      "home": "Deportivo",
      "away": "Rayo Vallecano",
      "homeCourt": "Deportivo",
@@ -30281,34 +30240,116 @@
      "majArbitre": null
     },
     {
-     "id": "401882742",
-     "date": "2027-01-10T20:00Z",
-     "home": "Elche",
-     "away": "Getafe",
-     "homeCourt": "Elche",
-     "awayCourt": "Getafe",
+     "id": "401882737",
+     "date": "2027-01-09T17:30Z",
+     "home": "Valencia",
+     "away": "Málaga",
+     "homeCourt": "Valencia",
+     "awayCourt": "Málaga",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Elche",
-     "awayEq": "Getafe",
+     "homeEq": "Valence",
+     "awayEq": null,
+     "homePromu": false,
+     "awayPromu": true,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.7964311601175298,
+      "cote": 1.255601299994879,
+      "coteRouge": 4.912343168912034,
+      "pBase": 0.7912280701754386,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.931454233268956,
+       "classement": 1.0468336517080166,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 5
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401882739",
+     "date": "2027-01-09T20:00Z",
+     "home": "Real Madrid",
+     "away": "Levante",
+     "homeCourt": "Real Madrid",
+     "awayCourt": "Levante",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Real Madrid",
+     "awayEq": "Levante",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.7374908146183959,
-      "cote": 1.355949091403173,
-      "coteRouge": 3.809390511597989,
+      "pNo": 0.8519798172974719,
+      "cote": 1.1737367243886792,
+      "coteRouge": 6.755835466097693,
       "pBase": 0.7912280701754386,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 1.0775413174981454,
-       "classement": 1.1669129693345957,
+       "equipes": 0.9007357157048417,
+       "classement": 0.7871390288098947,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 15
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401882746",
+     "date": "2027-01-10T13:00Z",
+     "home": "Alavés",
+     "away": "Real Sociedad",
+     "homeCourt": "Alavés",
+     "awayCourt": "Real Sociedad",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Alavés",
+     "awayEq": "Real Sociedad",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.7639770923762532,
+      "cote": 1.3089397705494383,
+      "coteRouge": 4.236876878044985,
+      "pBase": 0.7912280701754386,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.022446338905132,
+       "classement": 1.1057107357541824,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -30323,7 +30364,7 @@
     },
     {
      "id": "401882741",
-     "date": "2027-01-10T20:00Z",
+     "date": "2027-01-10T15:15Z",
      "home": "Espanyol",
      "away": "Real Betis",
      "homeCourt": "Espanyol",
@@ -30350,6 +30391,47 @@
       },
       "classementApplique": true,
       "gap": 9
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401882745",
+     "date": "2027-01-10T17:30Z",
+     "home": "Athletic Club",
+     "away": "Villarreal",
+     "homeCourt": "Athletic",
+     "awayCourt": "Villarreal",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Athletic Bilbao",
+     "awayEq": "Villarreal",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.7637369029955059,
+      "cote": 1.3093514220379165,
+      "coteRouge": 4.232569591606507,
+      "pBase": 0.7912280701754386,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.9698070124758968,
+       "classement": 1.1669129693345957,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -30404,49 +30486,8 @@
      "majArbitre": null
     },
     {
-     "id": "401882739",
-     "date": "2027-01-10T20:00Z",
-     "home": "Real Madrid",
-     "away": "Levante",
-     "homeCourt": "Real Madrid",
-     "awayCourt": "Levante",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Real Madrid",
-     "awayEq": "Levante",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8519798172974719,
-      "cote": 1.1737367243886792,
-      "coteRouge": 6.755835466097693,
-      "pBase": 0.7912280701754386,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.9007357157048417,
-       "classement": 0.7871390288098947,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 15
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401882738",
-     "date": "2027-01-10T20:00Z",
+     "date": "2027-01-11T20:00Z",
      "home": "Sevilla",
      "away": "Celta Vigo",
      "homeCourt": "Sevilla",
@@ -30473,47 +30514,6 @@
       },
       "classementApplique": true,
       "gap": 11
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401882737",
-     "date": "2027-01-10T20:00Z",
-     "home": "Valencia",
-     "away": "Málaga",
-     "homeCourt": "Valencia",
-     "awayCourt": "Málaga",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Valence",
-     "awayEq": null,
-     "homePromu": false,
-     "awayPromu": true,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.7964311601175298,
-      "cote": 1.255601299994879,
-      "coteRouge": 4.912343168912034,
-      "pBase": 0.7912280701754386,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.931454233268956,
-       "classement": 1.0468336517080166,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 5
      },
      "derby": {
       "est": false,
