@@ -1,7 +1,15 @@
 {
- "maj": "2026-12-17T16:10:04.530Z",
+ "maj": "2026-12-17T20:40:04.383Z",
  "ligues": {
   "0": [
+   {
+    "id": 72221496,
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "start": "2026-12-20T16:30:00.000Z",
+    "coteNon": 1.1,
+    "coteOui": 4.7
+   },
    {
     "id": 72221498,
     "home": "Bournemouth",
@@ -47,8 +55,8 @@
     "home": "Manchester City",
     "away": "Hull City",
     "start": "2026-12-19T15:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 4.9
+    "coteNon": 1.07,
+    "coteOui": 5.3
    },
    {
     "id": 72221512,
