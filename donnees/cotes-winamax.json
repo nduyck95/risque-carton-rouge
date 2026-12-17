@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T15:10:09.999Z",
+ "maj": "2026-12-17T15:40:05.065Z",
  "ligues": {
   "0": [
    {
@@ -17,6 +17,14 @@
     "start": "2026-12-19T12:30:00.000Z",
     "coteNon": 1.1,
     "coteOui": 4.6
+   },
+   {
+    "id": 72221502,
+    "home": "Brighton",
+    "away": "Ipswich",
+    "start": "2026-12-20T14:00:00.000Z",
+    "coteNon": 1.08,
+    "coteOui": 5
    },
    {
     "id": 72221506,
@@ -41,6 +49,14 @@
     "start": "2026-12-19T15:00:00.000Z",
     "coteNon": 1.08,
     "coteOui": 4.9
+   },
+   {
+    "id": 72221512,
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "start": "2026-12-20T14:00:00.000Z",
+    "coteNon": 1.07,
+    "coteOui": 5.4
    }
   ],
   "1": [],
