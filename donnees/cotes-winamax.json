@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:10:03.847Z",
+ "maj": "2026-12-18T10:10:04.278Z",
  "ligues": {
   "0": [
    {
@@ -55,7 +55,7 @@
     "home": "Manchester City",
     "away": "Hull City",
     "start": "2026-12-19T15:00:00.000Z",
-    "coteNon": 1.09,
+    "coteNon": 1.1,
     "coteOui": 4.7
    },
    {
@@ -90,8 +90,8 @@
     "home": "AC Milan",
     "away": "Como",
     "start": "2026-12-19T17:00:00.000Z",
-    "coteNon": 1.04,
-    "coteOui": 6
+    "coteNon": 1.03,
+    "coteOui": 6.25
    },
    {
     "id": 71945500,
