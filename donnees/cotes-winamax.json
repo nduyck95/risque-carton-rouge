@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T08:10:04.727Z",
+ "maj": "2026-12-18T08:40:04.214Z",
  "ligues": {
   "0": [
    {
@@ -82,8 +82,8 @@
     "home": "AC Milan",
     "away": "Como",
     "start": "2026-12-19T17:00:00.000Z",
-    "coteNon": 1.05,
-    "coteOui": 5.9
+    "coteNon": 1.04,
+    "coteOui": 6
    },
    {
     "id": 71945500,
@@ -91,7 +91,7 @@
     "away": "Juventus Turín",
     "start": "2026-12-19T19:45:00.000Z",
     "coteNon": 1.06,
-    "coteOui": 5.5
+    "coteOui": 5.6
    }
   ]
  }
