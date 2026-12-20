@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T17:40:03.980Z",
+ "maj": "2026-12-20T13:40:05.194Z",
  "ligues": {
   "0": [
    {
@@ -7,106 +7,66 @@
     "home": "Arsenal",
     "away": "Manchester United",
     "start": "2026-12-20T16:30:00.000Z",
-    "coteNon": 1.1,
-    "coteOui": 4.7
-   },
-   {
-    "id": 72221498,
-    "home": "Bournemouth",
-    "away": "Coventry City",
-    "start": "2026-12-19T15:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.7
-   },
-   {
-    "id": 72221500,
-    "home": "Brentford",
-    "away": "Newcastle",
-    "start": "2026-12-19T12:30:00.000Z",
     "coteNon": 1.12,
-    "coteOui": 4.6
+    "coteOui": 4.8
    },
    {
     "id": 72221502,
     "home": "Brighton",
     "away": "Ipswich",
     "start": "2026-12-20T14:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5
-   },
-   {
-    "id": 72221506,
-    "home": "Leeds",
-    "away": "Fulham",
-    "start": "2026-12-19T15:00:00.000Z",
     "coteNon": 1.09,
-    "coteOui": 5.4
-   },
-   {
-    "id": 72221508,
-    "home": "Liverpool",
-    "away": "Tottenham",
-    "start": "2026-12-19T17:30:00.000Z",
-    "coteNon": 1.15,
-    "coteOui": 4.3
-   },
-   {
-    "id": 72221510,
-    "home": "Manchester City",
-    "away": "Hull City",
-    "start": "2026-12-19T15:00:00.000Z",
-    "coteNon": 1.11,
-    "coteOui": 5
+    "coteOui": 5.3
    },
    {
     "id": 72221512,
     "home": "Nottingham Forest",
     "away": "Everton",
     "start": "2026-12-20T14:00:00.000Z",
-    "coteNon": 1.07,
-    "coteOui": 5.4
+    "coteNon": 1.08,
+    "coteOui": 5.8
    },
    {
     "id": 72221514,
     "home": "Sunderland",
     "away": "Crystal Palace",
     "start": "2026-12-20T14:00:00.000Z",
-    "coteNon": 1.11,
-    "coteOui": 4.5
+    "coteNon": 1.13,
+    "coteOui": 4.6
    }
   ],
   "1": [
    {
-    "id": 72478794,
-    "home": "FC Barcelona",
-    "away": "Real Sociedad",
-    "start": "2026-12-19T20:00:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.1
+    "id": 72478786,
+    "home": "Alavés",
+    "away": "Elche",
+    "start": "2026-12-20T17:30:00.000Z",
+    "coteNon": 1.17,
+    "coteOui": 4
    },
    {
-    "id": 72478798,
-    "home": "Osasuna",
-    "away": "Villarreal",
-    "start": "2026-12-19T17:30:00.000Z",
-    "coteNon": 1.18,
-    "coteOui": 3.55
-   },
-   {
-    "id": 72478802,
-    "home": "Sevilla FC",
-    "away": "Racing De Santander",
-    "start": "2026-12-19T13:00:00.000Z",
-    "coteNon": 1.14,
-    "coteOui": 4.5
-   },
-   {
-    "id": 72478804,
-    "home": "Valencia",
-    "away": "Espanyol",
-    "start": "2026-12-19T15:15:00.000Z",
+    "id": 72478790,
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "start": "2026-12-20T15:15:00.000Z",
     "coteNon": 1.19,
-    "coteOui": 3.8
+    "coteOui": 3.75
+   },
+   {
+    "id": 72478792,
+    "home": "Deportivo de A Coruña",
+    "away": "Real Madrid",
+    "start": "2026-12-20T20:00:00.000Z",
+    "coteNon": 1.09,
+    "coteOui": 5.2
+   },
+   {
+    "id": 72478796,
+    "home": "Getafe",
+    "away": "Levante",
+    "start": "2026-12-20T17:30:00.000Z",
+    "coteNon": 1.16,
+    "coteOui": 4.1
    }
   ],
   "2": [
@@ -115,56 +75,16 @@
     "home": "Atalanta Bérgamo",
     "away": "Nápoles",
     "start": "2026-12-20T19:45:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5.1
-   },
-   {
-    "id": 71945490,
-    "home": "Fiorentina",
-    "away": "Bolonia",
-    "start": "2026-12-20T11:30:00.000Z",
-    "coteNon": 1.08,
-    "coteOui": 5
+    "coteNon": 1.06,
+    "coteOui": 6.25
    },
    {
     "id": 71945494,
     "home": "Génova",
     "away": "Udinese",
     "start": "2026-12-20T17:00:00.000Z",
-    "coteNon": 1.03,
-    "coteOui": 6.5
-   },
-   {
-    "id": 71945496,
-    "home": "Lecce",
-    "away": "Inter Milán",
-    "start": "2026-12-18T19:45:00.000Z",
-    "coteNon": 1.11,
-    "coteOui": 5
-   },
-   {
-    "id": 71945498,
-    "home": "AC Milan",
-    "away": "Como",
-    "start": "2026-12-19T17:00:00.000Z",
     "coteNon": 1.05,
-    "coteOui": 6.75
-   },
-   {
-    "id": 71945500,
-    "home": "Roma",
-    "away": "Juventus Turín",
-    "start": "2026-12-19T19:45:00.000Z",
-    "coteNon": 1.06,
-    "coteOui": 5.6
-   },
-   {
-    "id": 71945502,
-    "home": "Sassuolo",
-    "away": "Parma",
-    "start": "2026-12-19T14:00:00.000Z",
-    "coteNon": 1.13,
-    "coteOui": 4.5
+    "coteOui": 6.5
    },
    {
     "id": 71945504,
@@ -172,14 +92,14 @@
     "away": "Cagliari",
     "start": "2026-12-20T14:00:00.000Z",
     "coteNon": 1.04,
-    "coteOui": 6.25
+    "coteOui": 7
    },
    {
     "id": 71945506,
     "home": "Venecia",
     "away": "Monza",
     "start": "2026-12-20T14:00:00.000Z",
-    "coteNon": 1.11,
+    "coteNon": 1.13,
     "coteOui": 4.5
    }
   ]
