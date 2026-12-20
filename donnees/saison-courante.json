@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-20T02:19:30.706Z",
+ "misAJour": "2026-12-20T08:43:08.034Z",
  "ligues": [
   {
    "il": 0,
@@ -10126,7 +10126,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:23.347Z"
+      "maj": "2026-12-20T08:42:59.000Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -10192,7 +10192,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:23.860Z"
+      "maj": "2026-12-20T08:42:59.518Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -10258,7 +10258,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:24.266Z"
+      "maj": "2026-12-20T08:43:00.083Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -10324,7 +10324,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:24.790Z"
+      "maj": "2026-12-20T08:43:00.624Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -10390,7 +10390,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:25.198Z"
+      "maj": "2026-12-20T08:43:01.143Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -29905,7 +29905,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:25.896Z"
+      "maj": "2026-12-20T08:43:02.034Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -29958,30 +29958,30 @@
      },
      "cotes": {
       "source": "Unibet",
-      "coteNon": 1.24,
+      "coteNon": 1.25,
       "sourceNon": "Unibet",
-      "coteOui": 3.5,
+      "coteOui": 3.4,
       "sourceOui": "Unibet",
-      "marge": 0.09216589861751157,
+      "marge": 0.09411764705882364,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.24,
-        "coteOui": 3.5,
+        "coteNon": 1.25,
+        "coteOui": 3.4,
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:26.315Z"
+      "maj": "2026-12-20T08:43:02.567Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.24,
+      "cote": 1.25,
       "coteEquitable": 1.1912431123975875,
-      "edge": 0.040929418264824546,
+      "edge": 0.049324010347605585,
       "interessant": true,
       "source": "Unibet",
-      "edgeNon": 0.040929418264824546,
-      "edgeOui": -0.43810722897329546
+      "edgeNon": 0.049324010347605585,
+      "edgeOui": -0.45416130814548694
      },
      "resultat": null,
      "fige": false,
@@ -30037,7 +30037,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:26.763Z"
+      "maj": "2026-12-20T08:43:03.071Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -30092,28 +30092,28 @@
       "source": "Unibet",
       "coteNon": 1.23,
       "sourceNon": "Unibet",
-      "coteOui": 3.6,
+      "coteOui": 3.55,
       "sourceOui": "Unibet",
-      "marge": 0.09078590785907847,
+      "marge": 0.09469827092637129,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.23,
-        "coteOui": 3.6,
+        "coteOui": 3.55,
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:27.189Z"
+      "maj": "2026-12-20T08:43:03.580Z"
      },
      "valueBet": {
       "mise": "Rouge",
-      "cote": 3.6,
+      "cote": 3.55,
       "coteEquitable": 3.7756187320020693,
-      "edge": -0.04651389466672795,
+      "edge": -0.05975675724080132,
       "interessant": false,
       "source": "Unibet",
       "edgeNon": -0.09577441932220132,
-      "edgeOui": -0.04651389466672795
+      "edgeOui": -0.05975675724080132
      },
      "resultat": null,
      "fige": false,
@@ -30169,7 +30169,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:27.623Z"
+      "maj": "2026-12-20T08:43:04.081Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -30235,7 +30235,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:28.023Z"
+      "maj": "2026-12-20T08:43:04.570Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -48995,7 +48995,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:28.769Z"
+      "maj": "2026-12-20T08:43:05.703Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49061,7 +49061,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:29.185Z"
+      "maj": "2026-12-20T08:43:06.202Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49127,7 +49127,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:29.600Z"
+      "maj": "2026-12-20T08:43:06.716Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49193,7 +49193,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:30.010Z"
+      "maj": "2026-12-20T08:43:07.283Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49248,18 +49248,18 @@
       "source": "Unibet",
       "coteNon": 1.1,
       "sourceNon": "Unibet",
-      "coteOui": 5.4,
+      "coteOui": 5.5,
       "sourceOui": "Unibet",
-      "marge": 0.09427609427609429,
+      "marge": 0.09090909090909083,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.1,
-        "coteOui": 5.4,
+        "coteOui": 5.5,
         "lu": null
        }
       ],
-      "maj": "2026-12-20T02:19:30.426Z"
+      "maj": "2026-12-20T08:43:07.914Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49269,7 +49269,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": -0.05801002100851482,
-      "edgeOui": -0.22431444232183617
+      "edgeOui": -0.20994989495742578
      },
      "resultat": null,
      "fige": false,
