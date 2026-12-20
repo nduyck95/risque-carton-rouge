@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-20T19:33:51.734Z",
+ "misAJour": "2026-12-20T22:47:38.722Z",
  "ligues": [
   {
    "il": 0,
@@ -10360,8 +10360,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-20T22:47:37.944Z"
      },
      "fige": true,
      "majArbitre": null
@@ -10405,18 +10405,18 @@
       "source": "Unibet",
       "coteNon": 1.21,
       "sourceNon": "Unibet",
-      "coteOui": 3.75,
+      "coteOui": 3.8,
       "sourceOui": "Unibet",
-      "marge": 0.09311294765840228,
+      "marge": 0.0896041757285777,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.21,
-        "coteOui": 3.75,
+        "coteOui": 3.8,
         "lu": null
        }
       ],
-      "maj": "2026-12-20T19:33:48.157Z"
+      "maj": "2026-12-20T22:47:36.007Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -10426,7 +10426,7 @@
       "interessant": true,
       "source": "Unibet",
       "edgeNon": 0.04857681700031091,
-      "edgeOui": -0.4997215402902201
+      "edgeOui": -0.49305116082742306
      },
      "resultat": null,
      "fige": false,
@@ -30100,8 +30100,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-20T22:47:38.169Z"
      },
      "fige": true,
      "majArbitre": null
@@ -30177,8 +30177,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-20T22:47:38.374Z"
      },
      "fige": true,
      "majArbitre": null
@@ -30190,7 +30190,7 @@
      "away": "Real Madrid",
      "homeCourt": "Deportivo",
      "awayCourt": "Real Madrid",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": null,
      "awayEq": "Real Madrid",
@@ -30245,8 +30245,13 @@
       "edgeNon": -0.008565476642738545,
       "edgeOui": -0.332553019688274
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": false,
+      "confirmeLe": null
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -30299,7 +30304,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T19:33:50.020Z"
+      "maj": "2026-12-20T22:47:37.030Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -49293,8 +49298,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-20T22:47:38.601Z"
      },
      "fige": true,
      "majArbitre": null
@@ -49306,7 +49311,7 @@
      "away": "Napoli",
      "homeCourt": "Atalanta",
      "awayCourt": "Napoli",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Atalanta",
      "awayEq": "Naples",
@@ -49361,8 +49366,13 @@
       "edgeNon": -0.06657356627207378,
       "edgeOui": -0.16685625286419448
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": false,
+      "confirmeLe": null
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
