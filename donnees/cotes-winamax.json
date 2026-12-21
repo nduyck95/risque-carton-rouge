@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T10:10:05.040Z",
+ "maj": "2026-12-21T10:40:03.729Z",
  "ligues": {
   "0": [
    {
@@ -17,8 +17,8 @@
     "home": "Athletic Bilbao",
     "away": "Real Betis",
     "start": "2026-12-21T20:00:00.000Z",
-    "coteNon": 1.21,
-    "coteOui": 3.6
+    "coteNon": 1.2,
+    "coteOui": 3.65
    }
   ],
   "2": []
