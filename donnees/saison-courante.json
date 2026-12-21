@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-20T22:47:38.722Z",
+ "misAJour": "2026-12-21T01:58:50.779Z",
  "ligues": [
   {
    "il": 0,
@@ -10416,7 +10416,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-20T22:47:36.007Z"
+      "maj": "2026-12-21T01:58:49.491Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -30248,8 +30248,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-21T01:58:50.479Z"
      },
      "fige": true,
      "majArbitre": null
@@ -30293,18 +30293,18 @@
       "source": "Unibet",
       "coteNon": 1.2,
       "sourceNon": "Unibet",
-      "coteOui": 3.8,
+      "coteOui": 3.9,
       "sourceOui": "Unibet",
-      "marge": 0.09649122807017552,
+      "marge": 0.08974358974358987,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.2,
-        "coteOui": 3.8,
+        "coteOui": 3.9,
         "lu": null
        }
       ],
-      "maj": "2026-12-20T22:47:37.030Z"
+      "maj": "2026-12-21T01:58:50.253Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -30314,7 +30314,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": -0.046017695328078534,
-      "edgeOui": -0.22094396479441814
+      "edgeOui": -0.20044249018374483
      },
      "resultat": null,
      "fige": false,
@@ -49369,8 +49369,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-21T01:58:50.659Z"
      },
      "fige": true,
      "majArbitre": null
