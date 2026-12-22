@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-21T18:52:10.321Z",
+ "misAJour": "2026-12-22T01:19:21.226Z",
  "ligues": [
   {
    "il": 0,
@@ -10373,7 +10373,7 @@
      "away": "Aston Villa",
      "homeCourt": "Chelsea",
      "awayCourt": "Aston Villa",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Chelsea",
      "awayEq": "Aston Villa",
@@ -10383,18 +10383,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8665924107440587,
-      "cote": 1.1539450237527435,
-      "coteRouge": 7.495825429252818,
+      "pNo": 0.8670531857437515,
+      "cote": 1.1533317868409743,
+      "coteRouge": 7.521804908183421,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0687356282847935,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -10427,15 +10427,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.22,
-      "coteEquitable": 1.1539450237527435,
-      "edge": 0.05724274110775163,
+      "coteEquitable": 1.1533317868409743,
+      "edge": 0.057804886607376815,
       "interessant": true,
       "source": "Unibet",
-      "edgeNon": 0.05724274110775163,
-      "edgeOui": -0.47304002243903176
+      "edgeNon": 0.057804886607376815,
+      "edgeOui": -0.4748600836878182
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-22T01:19:20.522Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -30267,7 +30272,7 @@
      "away": "Real Betis",
      "homeCourt": "Athletic",
      "awayCourt": "Betis",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Athletic Bilbao",
      "awayEq": "Real Betis",
@@ -30277,18 +30282,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.7949852538932679,
-      "cote": 1.2578849671773367,
-      "coteRouge": 4.877697916809326,
+      "pNo": 0.7835451746444415,
+      "cote": 1.2762506009353982,
+      "coteRouge": 4.619901627775471,
       "pBase": 0.7912280701754386,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9126587420432486,
-       "classement": 1.0759809340376505,
+       "classement": 1.1360220159079695,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -30321,15 +30326,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.21,
-      "coteEquitable": 1.2578849671773367,
-      "edge": -0.03806784278914588,
+      "coteEquitable": 1.2762506009353982,
+      "edge": -0.051910338680225765,
       "interessant": false,
       "source": "Winamax",
-      "edgeNon": -0.03806784278914588,
-      "edgeOui": -0.13893806635172512
+      "edgeNon": -0.051910338680225765,
+      "edgeOui": -0.0908897335066543
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": true,
+      "confirme": true,
+      "confirmeLe": "2026-12-22T01:19:21.105Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
