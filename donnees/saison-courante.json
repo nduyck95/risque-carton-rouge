@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-22T12:49:56.876Z",
+ "misAJour": "2026-12-23T12:29:16.697Z",
  "ligues": [
   {
    "il": 0,
@@ -13314,34 +13314,75 @@
      "majArbitre": null
     },
     {
-     "id": "401878712",
-     "date": "2027-02-06T15:00Z",
-     "home": "Arsenal",
-     "away": "Liverpool",
-     "homeCourt": "Arsenal",
-     "awayCourt": "Liverpool",
+     "id": "401878710",
+     "date": "2027-02-05T20:00Z",
+     "home": "Leeds United",
+     "away": "AFC Bournemouth",
+     "homeCourt": "Leeds",
+     "awayCourt": "Bournemouth",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Arsenal",
-     "awayEq": "Liverpool",
+     "homeEq": "Leeds United",
+     "awayEq": "Bournemouth",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9157676463826403,
-      "cote": 1.0919800496884604,
-      "coteRouge": 11.871922807032986,
+      "pNo": 0.8892474208783591,
+      "cote": 1.1245464159032865,
+      "coteRouge": 9.029135103948121,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 0.6771288042422932,
-       "classement": 1.0129417298682177,
+       "equipes": 0.8996176329966451,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 6
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879149",
+     "date": "2027-02-06T12:30Z",
+     "home": "Ipswich Town",
+     "away": "Tottenham Hotspur",
+     "homeCourt": "Ipswich",
+     "awayCourt": "Spurs",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Ipswich Town",
+     "awayEq": "Tottenham",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.871699722767119,
+      "cote": 1.147184028951627,
+      "coteRouge": 7.794215426244759,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.045771823377587,
+       "classement": 0.999004568245194,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -13437,211 +13478,6 @@
      "majArbitre": null
     },
     {
-     "id": "401879151",
-     "date": "2027-02-06T15:00Z",
-     "home": "Everton",
-     "away": "Newcastle United",
-     "homeCourt": "Everton",
-     "awayCourt": "Newcastle",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Everton",
-     "awayEq": "Newcastle",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8949817279019578,
-      "cote": 1.1173412471159931,
-      "coteRouge": 9.522152479012677,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8530391808074629,
-       "classement": 1.0024730473395107,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 6
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879150",
-     "date": "2027-02-06T15:00Z",
-     "home": "Fulham",
-     "away": "Manchester City",
-     "homeCourt": "Fulham",
-     "awayCourt": "Man City",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Fulham",
-     "awayEq": "Manchester City",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.907588226991968,
-      "cote": 1.101821255785031,
-      "coteRouge": 10.82113206412655,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.7744650273694775,
-       "classement": 0.9716331136067556,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 15
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879149",
-     "date": "2027-02-06T15:00Z",
-     "home": "Ipswich Town",
-     "away": "Tottenham Hotspur",
-     "homeCourt": "Ipswich",
-     "awayCourt": "Spurs",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Ipswich Town",
-     "awayEq": "Tottenham",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.871699722767119,
-      "cote": 1.147184028951627,
-      "coteRouge": 7.794215426244759,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 1.045771823377587,
-       "classement": 0.999004568245194,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 7
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401878710",
-     "date": "2027-02-06T15:00Z",
-     "home": "Leeds United",
-     "away": "AFC Bournemouth",
-     "homeCourt": "Leeds",
-     "awayCourt": "Bournemouth",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Leeds United",
-     "awayEq": "Bournemouth",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8892474208783591,
-      "cote": 1.1245464159032865,
-      "coteRouge": 9.029135103948121,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8996176329966451,
-       "classement": 1.0024730473395107,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 6
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879148",
-     "date": "2027-02-06T15:00Z",
-     "home": "Manchester United",
-     "away": "Chelsea",
-     "homeCourt": "Man Utd",
-     "awayCourt": "Chelsea",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Manchester United",
-     "awayEq": "Chelsea",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8698628608378086,
-      "cote": 1.1496065012326768,
-      "coteRouge": 7.68420150033949,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 1.071840580249649,
-       "classement": 0.9886620759693807,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 10
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401879147",
      "date": "2027-02-06T15:00Z",
      "home": "Nottingham Forest",
@@ -13724,8 +13560,172 @@
      "majArbitre": null
     },
     {
+     "id": "401879148",
+     "date": "2027-02-06T17:30Z",
+     "home": "Manchester United",
+     "away": "Chelsea",
+     "homeCourt": "Man Utd",
+     "awayCourt": "Chelsea",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Manchester United",
+     "awayEq": "Chelsea",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8698628608378086,
+      "cote": 1.1496065012326768,
+      "coteRouge": 7.68420150033949,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.071840580249649,
+       "classement": 0.9886620759693807,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 10
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879151",
+     "date": "2027-02-07T14:00Z",
+     "home": "Everton",
+     "away": "Newcastle United",
+     "homeCourt": "Everton",
+     "awayCourt": "Newcastle",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Everton",
+     "awayEq": "Newcastle",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8949817279019578,
+      "cote": 1.1173412471159931,
+      "coteRouge": 9.522152479012677,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8530391808074629,
+       "classement": 1.0024730473395107,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 6
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879150",
+     "date": "2027-02-07T14:00Z",
+     "home": "Fulham",
+     "away": "Manchester City",
+     "homeCourt": "Fulham",
+     "awayCourt": "Man City",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Fulham",
+     "awayEq": "Manchester City",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.907588226991968,
+      "cote": 1.101821255785031,
+      "coteRouge": 10.82113206412655,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.7744650273694775,
+       "classement": 0.9716331136067556,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 15
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878712",
+     "date": "2027-02-07T16:30Z",
+     "home": "Arsenal",
+     "away": "Liverpool",
+     "homeCourt": "Arsenal",
+     "awayCourt": "Liverpool",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Arsenal",
+     "awayEq": "Liverpool",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9157676463826403,
+      "cote": 1.0919800496884604,
+      "coteRouge": 11.871922807032986,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.6771288042422932,
+       "classement": 1.0129417298682177,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 3
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
      "id": "401879146",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-09T19:30Z",
      "home": "Aston Villa",
      "away": "AFC Bournemouth",
      "homeCourt": "Aston Villa",
@@ -13765,49 +13765,8 @@
      "majArbitre": null
     },
     {
-     "id": "401879145",
-     "date": "2027-02-10T20:00Z",
-     "home": "Coventry City",
-     "away": "Liverpool",
-     "homeCourt": "Coventry",
-     "awayCourt": "Liverpool",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": null,
-     "awayEq": "Liverpool",
-     "homePromu": true,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9024716850060467,
-      "cote": 1.1080680054724374,
-      "coteRouge": 10.253432555068743,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8060602217673545,
-       "classement": 0.9852354885322006,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 11
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401878708",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-09T19:30Z",
      "home": "Crystal Palace",
      "away": "Brentford",
      "homeCourt": "C Palace",
@@ -13847,8 +13806,131 @@
      "majArbitre": null
     },
     {
+     "id": "401879143",
+     "date": "2027-02-09T19:30Z",
+     "home": "Hull City",
+     "away": "Sunderland",
+     "homeCourt": "Hull",
+     "awayCourt": "Sunderland",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": null,
+     "awayEq": "Sunderland",
+     "homePromu": true,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.884341269702652,
+      "cote": 1.1307851779169331,
+      "coteRouge": 8.64612638777109,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.9427309424519026,
+       "classement": 0.999004568245194,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 7
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879142",
+     "date": "2027-02-09T20:15Z",
+     "home": "Manchester United",
+     "away": "Brighton & Hove Albion",
+     "homeCourt": "Man Utd",
+     "awayCourt": "Brighton",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Manchester United",
+     "awayEq": "Brighton",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8884467025923078,
+      "cote": 1.1255599205694637,
+      "coteRouge": 8.964324885398188,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.9414117580885186,
+       "classement": 0.9648940081754125,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 17
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879145",
+     "date": "2027-02-10T19:30Z",
+     "home": "Coventry City",
+     "away": "Liverpool",
+     "homeCourt": "Coventry",
+     "awayCourt": "Liverpool",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": null,
+     "awayEq": "Liverpool",
+     "homePromu": true,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9024716850060467,
+      "cote": 1.1080680054724374,
+      "coteRouge": 10.253432555068743,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8060602217673545,
+       "classement": 0.9852354885322006,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 11
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
      "id": "401878707",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-10T19:30Z",
      "home": "Everton",
      "away": "Leeds United",
      "homeCourt": "Everton",
@@ -13889,7 +13971,7 @@
     },
     {
      "id": "401879144",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-10T19:30Z",
      "home": "Fulham",
      "away": "Nottingham Forest",
      "homeCourt": "Fulham",
@@ -13929,131 +14011,8 @@
      "majArbitre": null
     },
     {
-     "id": "401879143",
-     "date": "2027-02-10T20:00Z",
-     "home": "Hull City",
-     "away": "Sunderland",
-     "homeCourt": "Hull",
-     "awayCourt": "Sunderland",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": null,
-     "awayEq": "Sunderland",
-     "homePromu": true,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.884341269702652,
-      "cote": 1.1307851779169331,
-      "coteRouge": 8.64612638777109,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.9427309424519026,
-       "classement": 0.999004568245194,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 7
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401878706",
-     "date": "2027-02-10T20:00Z",
-     "home": "Ipswich Town",
-     "away": "Arsenal",
-     "homeCourt": "Ipswich",
-     "awayCourt": "Arsenal",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Ipswich Town",
-     "awayEq": "Arsenal",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9032579458301904,
-      "cote": 1.1071034632093864,
-      "coteRouge": 10.336766244850637,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8192657701972548,
-       "classement": 0.9615399000761847,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 18
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879142",
-     "date": "2027-02-10T20:00Z",
-     "home": "Manchester United",
-     "away": "Brighton & Hove Albion",
-     "homeCourt": "Man Utd",
-     "awayCourt": "Brighton",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Manchester United",
-     "awayEq": "Brighton",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8884467025923078,
-      "cote": 1.1255599205694637,
-      "coteRouge": 8.964324885398188,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.9414117580885186,
-       "classement": 0.9648940081754125,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 17
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401879141",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-10T19:30Z",
      "home": "Newcastle United",
      "away": "Chelsea",
      "homeCourt": "Newcastle",
@@ -14094,7 +14053,7 @@
     },
     {
      "id": "401879140",
-     "date": "2027-02-10T20:00Z",
+     "date": "2027-02-10T20:15Z",
      "home": "Tottenham Hotspur",
      "away": "Manchester City",
      "homeCourt": "Spurs",
@@ -14121,6 +14080,88 @@
       },
       "classementApplique": true,
       "gap": 10
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878706",
+     "date": "2027-02-11T20:00Z",
+     "home": "Ipswich Town",
+     "away": "Arsenal",
+     "homeCourt": "Ipswich",
+     "awayCourt": "Arsenal",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Ipswich Town",
+     "awayEq": "Arsenal",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9032579458301904,
+      "cote": 1.1071034632093864,
+      "coteRouge": 10.336766244850637,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8192657701972548,
+       "classement": 0.9615399000761847,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 18
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878705",
+     "date": "2027-02-20T12:30Z",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "homeCourt": "Arsenal",
+     "awayCourt": "Fulham",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Arsenal",
+     "awayEq": "Fulham",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.907349924057841,
+      "cote": 1.1021106339303037,
+      "coteRouge": 10.793299302035058,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.779168379460685,
+       "classement": 0.9682584054476936,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 16
      },
      "derby": {
       "est": false,
@@ -14175,47 +14216,6 @@
      "majArbitre": null
     },
     {
-     "id": "401878705",
-     "date": "2027-02-20T15:00Z",
-     "home": "Arsenal",
-     "away": "Fulham",
-     "homeCourt": "Arsenal",
-     "awayCourt": "Fulham",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Arsenal",
-     "awayEq": "Fulham",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.907349924057841,
-      "cote": 1.1021106339303037,
-      "coteRouge": 10.793299302035058,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.779168379460685,
-       "classement": 0.9682584054476936,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 16
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401879138",
      "date": "2027-02-20T15:00Z",
      "home": "Brentford",
@@ -14239,47 +14239,6 @@
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8901312265431695,
-       "classement": 0.9920991040501275,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 9
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879137",
-     "date": "2027-02-20T15:00Z",
-     "home": "Brighton & Hove Albion",
-     "away": "Tottenham Hotspur",
-     "homeCourt": "Brighton",
-     "awayCourt": "Spurs",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Brighton",
-     "awayEq": "Tottenham",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8731832380055354,
-      "cote": 1.145234993612716,
-      "coteRouge": 7.885392942327679,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 1.0408746182966646,
        "classement": 0.9920991040501275,
        "derby": 1
       },
@@ -14380,129 +14339,6 @@
      "majArbitre": null
     },
     {
-     "id": "401878703",
-     "date": "2027-02-20T15:00Z",
-     "home": "Liverpool",
-     "away": "Hull City",
-     "homeCourt": "Liverpool",
-     "awayCourt": "Hull",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Liverpool",
-     "awayEq": null,
-     "homePromu": false,
-     "awayPromu": true,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9004209553560812,
-      "cote": 1.1105916561043818,
-      "coteRouge": 10.04227348812057,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8060602217673545,
-       "classement": 1.0059520530361246,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 5
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879135",
-     "date": "2027-02-20T15:00Z",
-     "home": "Manchester City",
-     "away": "Newcastle United",
-     "homeCourt": "Man City",
-     "awayCourt": "Newcastle",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Manchester City",
-     "awayEq": "Newcastle",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9116417282959892,
-      "cote": 1.0969221449188895,
-      "coteRouge": 11.317559530248346,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.7177138435641601,
-       "classement": 1.0024730473395107,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 6
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401879134",
-     "date": "2027-02-20T15:00Z",
-     "home": "Nottingham Forest",
-     "away": "Manchester United",
-     "homeCourt": "Nottm Forest",
-     "awayCourt": "Man Utd",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Nottingham Forest",
-     "awayEq": "Manchester United",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.8934465412757053,
-      "cote": 1.119261146360422,
-      "coteRouge": 9.384960488119711,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.868514139022737,
-       "classement": 0.999004568245194,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 7
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401878702",
      "date": "2027-02-20T15:00Z",
      "home": "Sunderland",
@@ -14544,34 +14380,239 @@
      "majArbitre": null
     },
     {
-     "id": "401879133",
-     "date": "2027-02-27T15:00Z",
-     "home": "Aston Villa",
-     "away": "Chelsea",
-     "homeCourt": "Aston Villa",
-     "awayCourt": "Chelsea",
+     "id": "401879135",
+     "date": "2027-02-20T17:30Z",
+     "home": "Manchester City",
+     "away": "Newcastle United",
+     "homeCourt": "Man City",
+     "awayCourt": "Newcastle",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Aston Villa",
-     "awayEq": "Chelsea",
+     "homeEq": "Manchester City",
+     "awayEq": "Newcastle",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8670531857437515,
-      "cote": 1.1533317868409743,
-      "coteRouge": 7.521804908183421,
+      "pNo": 0.9116417282959892,
+      "cote": 1.0969221449188895,
+      "coteRouge": 11.317559530248346,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 1.0687356282847935,
-       "classement": 1.0129417298682177,
+       "equipes": 0.7177138435641601,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 6
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878703",
+     "date": "2027-02-21T14:00Z",
+     "home": "Liverpool",
+     "away": "Hull City",
+     "homeCourt": "Liverpool",
+     "awayCourt": "Hull",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Liverpool",
+     "awayEq": null,
+     "homePromu": false,
+     "awayPromu": true,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9004209553560812,
+      "cote": 1.1105916561043818,
+      "coteRouge": 10.04227348812057,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8060602217673545,
+       "classement": 1.0059520530361246,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 5
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879134",
+     "date": "2027-02-21T16:30Z",
+     "home": "Nottingham Forest",
+     "away": "Manchester United",
+     "homeCourt": "Nottm Forest",
+     "awayCourt": "Man Utd",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Nottingham Forest",
+     "awayEq": "Manchester United",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8934465412757053,
+      "cote": 1.119261146360422,
+      "coteRouge": 9.384960488119711,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.868514139022737,
+       "classement": 0.999004568245194,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 7
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879137",
+     "date": "2027-02-22T20:00Z",
+     "home": "Brighton & Hove Albion",
+     "away": "Tottenham Hotspur",
+     "homeCourt": "Brighton",
+     "awayCourt": "Spurs",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Brighton",
+     "awayEq": "Tottenham",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8731832380055354,
+      "cote": 1.145234993612716,
+      "coteRouge": 7.885392942327679,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.0408746182966646,
+       "classement": 0.9920991040501275,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 9
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878699",
+     "date": "2027-02-26T20:00Z",
+     "home": "Fulham",
+     "away": "Leeds United",
+     "homeCourt": "Fulham",
+     "awayCourt": "Leeds",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Fulham",
+     "awayEq": "Leeds United",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9017632003192161,
+      "cote": 1.1089385768303797,
+      "coteRouge": 10.179484706845654,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.8147407669946866,
+       "classement": 0.9818193201780877,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 12
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878698",
+     "date": "2027-02-27T12:30Z",
+     "home": "Hull City",
+     "away": "Manchester City",
+     "homeCourt": "Hull",
+     "awayCourt": "Man City",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": null,
+     "awayEq": "Manchester City",
+     "homePromu": true,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9043467919765895,
+      "cote": 1.105770495203887,
+      "coteRouge": 10.454432430068175,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.7796665129958231,
+       "classement": 0.999004568245194,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -14708,88 +14749,6 @@
      "majArbitre": null
     },
     {
-     "id": "401878699",
-     "date": "2027-02-27T15:00Z",
-     "home": "Fulham",
-     "away": "Leeds United",
-     "homeCourt": "Fulham",
-     "awayCourt": "Leeds",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Fulham",
-     "awayEq": "Leeds United",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9017632003192161,
-      "cote": 1.1089385768303797,
-      "coteRouge": 10.179484706845654,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.8147407669946866,
-       "classement": 0.9818193201780877,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 12
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401878698",
-     "date": "2027-02-27T15:00Z",
-     "home": "Hull City",
-     "away": "Manchester City",
-     "homeCourt": "Hull",
-     "awayCourt": "Man City",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": null,
-     "awayEq": "Manchester City",
-     "homePromu": true,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9043467919765895,
-      "cote": 1.105770495203887,
-      "coteRouge": 10.454432430068175,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.7796665129958231,
-       "classement": 0.999004568245194,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 7
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
      "id": "401879131",
      "date": "2027-02-27T15:00Z",
      "home": "Ipswich Town",
@@ -14818,47 +14777,6 @@
       },
       "classementApplique": true,
       "gap": 16
-     },
-     "derby": {
-      "est": false,
-      "label": null,
-      "mult": 1
-     },
-     "cotes": null,
-     "valueBet": null,
-     "resultat": null,
-     "fige": false,
-     "majArbitre": null
-    },
-    {
-     "id": "401878697",
-     "date": "2027-02-27T15:00Z",
-     "home": "Manchester United",
-     "away": "Arsenal",
-     "homeCourt": "Man Utd",
-     "awayCourt": "Arsenal",
-     "statut": "a_venir",
-     "score": null,
-     "homeEq": "Manchester United",
-     "awayEq": "Arsenal",
-     "homePromu": false,
-     "awayPromu": false,
-     "arbitre": null,
-     "arbitreConnu": false,
-     "arbitreActif": true,
-     "prediction": {
-      "pNo": 0.9102417217347616,
-      "cote": 1.0986092772084484,
-      "coteRouge": 11.141033666498927,
-      "pBase": 0.8771929824561403,
-      "facteurs": {
-       "arbitre": 1,
-       "equipes": 0.7627758746477246,
-       "classement": 0.95819605941287,
-       "derby": 1
-      },
-      "classementApplique": true,
-      "gap": 19
      },
      "derby": {
       "est": false,
@@ -14914,7 +14832,7 @@
     },
     {
      "id": "401879129",
-     "date": "2027-02-27T15:00Z",
+     "date": "2027-02-27T17:30Z",
      "home": "Tottenham Hotspur",
      "away": "Liverpool",
      "homeCourt": "Spurs",
@@ -14941,6 +14859,88 @@
       },
       "classementApplique": true,
       "gap": 8
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401879133",
+     "date": "2027-02-28T14:00Z",
+     "home": "Aston Villa",
+     "away": "Chelsea",
+     "homeCourt": "Aston Villa",
+     "awayCourt": "Chelsea",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Aston Villa",
+     "awayEq": "Chelsea",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.8670531857437515,
+      "cote": 1.1533317868409743,
+      "coteRouge": 7.521804908183421,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 1.0687356282847935,
+       "classement": 1.0129417298682177,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 3
+     },
+     "derby": {
+      "est": false,
+      "label": null,
+      "mult": 1
+     },
+     "cotes": null,
+     "valueBet": null,
+     "resultat": null,
+     "fige": false,
+     "majArbitre": null
+    },
+    {
+     "id": "401878697",
+     "date": "2027-02-28T16:30Z",
+     "home": "Manchester United",
+     "away": "Arsenal",
+     "homeCourt": "Man Utd",
+     "awayCourt": "Arsenal",
+     "statut": "a_venir",
+     "score": null,
+     "homeEq": "Manchester United",
+     "awayEq": "Arsenal",
+     "homePromu": false,
+     "awayPromu": false,
+     "arbitre": null,
+     "arbitreConnu": false,
+     "arbitreActif": true,
+     "prediction": {
+      "pNo": 0.9102417217347616,
+      "cote": 1.0986092772084484,
+      "coteRouge": 11.141033666498927,
+      "pBase": 0.8771929824561403,
+      "facteurs": {
+       "arbitre": 1,
+       "equipes": 0.7627758746477246,
+       "classement": 0.95819605941287,
+       "derby": 1
+      },
+      "classementApplique": true,
+      "gap": 19
      },
      "derby": {
       "est": false,
@@ -51079,34 +51079,34 @@
      "majArbitre": null
     },
     {
-     "id": "401875135",
+     "id": "401875022",
      "date": "2027-01-23T14:00Z",
-     "home": "Genoa",
-     "away": "Parma",
-     "homeCourt": "Genoa",
-     "awayCourt": "Parma",
+     "home": "Fiorentina",
+     "away": "Sassuolo",
+     "homeCourt": "Fiorentina",
+     "awayCourt": "Sassuolo",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Genoa",
-     "awayEq": "Parme",
+     "homeEq": "Fiorentina",
+     "awayEq": "Sassuolo",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8574491715820507,
-      "cote": 1.1662498876229987,
-      "coteRouge": 7.015041659863724,
+      "pNo": 0.8168057405097344,
+      "cote": 1.2242813075431396,
+      "coteRouge": 5.458686329923657,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 0.8773402550564829,
-       "classement": 1.0121746368766102,
+       "equipes": 1.0118865303188505,
+       "classement": 1.1278044591890148,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -51243,34 +51243,34 @@
      "majArbitre": null
     },
     {
-     "id": "401875022",
+     "id": "401875135",
      "date": "2027-01-24T11:30Z",
-     "home": "Fiorentina",
-     "away": "Sassuolo",
-     "homeCourt": "Fiorentina",
-     "awayCourt": "Sassuolo",
+     "home": "Genoa",
+     "away": "Parma",
+     "homeCourt": "Genoa",
+     "awayCourt": "Parma",
      "statut": "a_venir",
      "score": null,
-     "homeEq": "Fiorentina",
-     "awayEq": "Sassuolo",
+     "homeEq": "Genoa",
+     "awayEq": "Parme",
      "homePromu": false,
      "awayPromu": false,
      "arbitre": null,
      "arbitreConnu": false,
      "arbitreActif": false,
      "prediction": {
-      "pNo": 0.8168057405097344,
-      "cote": 1.2242813075431396,
-      "coteRouge": 5.458686329923657,
+      "pNo": 0.8574491715820507,
+      "cote": 1.1662498876229987,
+      "coteRouge": 7.015041659863724,
       "pBase": 0.8394736842105263,
       "facteurs": {
        "arbitre": 1,
-       "equipes": 1.0118865303188505,
-       "classement": 1.1278044591890148,
+       "equipes": 0.8773402550564829,
+       "classement": 1.0121746368766102,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 6
      },
      "derby": {
       "est": false,
