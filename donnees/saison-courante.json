@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-27T16:56:36.810Z",
+ "misAJour": "2026-12-27T21:24:26.329Z",
  "ligues": [
   {
    "il": 0,
@@ -11005,8 +11005,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-27T21:24:26.209Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11018,7 +11018,7 @@
      "away": "Nottingham Forest",
      "homeCourt": "Man Utd",
      "awayCourt": "Nottm Forest",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Manchester United",
      "awayEq": "Nottingham Forest",
@@ -11028,18 +11028,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8934465412757053,
-      "cote": 1.119261146360422,
-      "coteRouge": 9.384960488119711,
+      "pNo": 0.8923333305988428,
+      "cote": 1.1206574558062314,
+      "coteRouge": 9.287925460702064,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.868514139022737,
-       "classement": 0.999004568245194,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -11066,15 +11066,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.13,
-      "coteEquitable": 1.119261146360422,
-      "edge": 0.009594591641546968,
+      "coteEquitable": 1.1206574558062314,
+      "edge": 0.00833666357669216,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.009594591641546968,
-      "edgeOui": -0.48854339812338565
+      "edgeNon": 0.00833666357669216,
+      "edgeOui": -0.48319998687444543
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": true,
+      "confirmeLe": "2026-12-27T21:24:21.246Z"
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -11084,7 +11089,7 @@
      "away": "Arsenal",
      "homeCourt": "C Palace",
      "awayCourt": "Arsenal",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": "Crystal Palace",
      "awayEq": "Arsenal",
@@ -11139,8 +11144,13 @@
       "edgeNon": 0.021242690663149322,
       "edgeOui": -0.5591191547462023
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": false,
+      "confirmeLe": null
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -11365,18 +11375,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.907349924057841,
-      "cote": 1.1021106339303037,
-      "coteRouge": 10.793299302035058,
+      "pNo": 0.9076718542998328,
+      "cote": 1.101719740744179,
+      "coteRouge": 10.830933432232776,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.779168379460685,
-       "classement": 0.9682584054476936,
+       "classement": 0.9648940081754125,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 16
+      "gap": 17
      },
      "derby": {
       "est": false,
@@ -11406,18 +11416,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8866870659655138,
-      "cote": 1.1277936020315122,
-      "coteRouge": 8.825117878384965,
+      "pNo": 0.8855042759152459,
+      "cote": 1.1293000239512256,
+      "coteRouge": 8.733950616878603,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.917231623014224,
-       "classement": 1.0059520530361246,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -11447,18 +11457,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.898004487380286,
-      "cote": 1.1135801814501636,
-      "coteRouge": 9.804352900587485,
+      "pNo": 0.8976508296261264,
+      "cote": 1.114018911358331,
+      "coteRouge": 9.770474898302327,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8227666493242656,
-       "classement": 1.0094416067507448,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -11529,18 +11539,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8596422359471855,
-      "cote": 1.1632746254006041,
-      "coteRouge": 7.124650401410747,
+      "pNo": 0.8615775843420524,
+      "cote": 1.1606615796111437,
+      "coteRouge": 7.224263463737528,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.1480258464127686,
-       "classement": 0.9955465943072397,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 12
      },
      "derby": {
       "est": false,
