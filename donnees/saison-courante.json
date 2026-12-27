@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-27T11:54:57.685Z",
+ "misAJour": "2026-12-27T16:56:36.810Z",
  "ligues": [
   {
    "il": 0,
@@ -10947,7 +10947,7 @@
      "away": "Chelsea",
      "homeCourt": "Coventry",
      "awayCourt": "Chelsea",
-     "statut": "a_venir",
+     "statut": "termine",
      "score": null,
      "homeEq": null,
      "awayEq": "Chelsea",
@@ -10957,18 +10957,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.864448698482517,
-      "cote": 1.1568066465429752,
-      "coteRouge": 7.3772806959808,
+      "pNo": 0.8653852720152577,
+      "cote": 1.1555546787516495,
+      "coteRouge": 7.428607664039136,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.101051930238478,
-       "classement": 1.0024730473395107,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -10995,15 +10995,20 @@
      "valueBet": {
       "mise": "Pas de rouge",
       "cote": 1.15,
-      "coteEquitable": 1.1568066465429752,
-      "edge": -0.005883996745105424,
+      "coteEquitable": 1.1555546787516495,
+      "edge": -0.00480693718245373,
       "interessant": false,
       "source": "Unibet",
-      "edgeNon": -0.005883996745105424,
-      "edgeOui": -0.40357427332307494
+      "edgeNon": -0.00480693718245373,
+      "edgeOui": -0.40769519686713396
      },
-     "resultat": null,
-     "fige": false,
+     "resultat": {
+      "termine": true,
+      "aRouge": false,
+      "confirme": false,
+      "confirmeLe": null
+     },
+     "fige": true,
      "majArbitre": null
     },
     {
@@ -11122,7 +11127,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-27T11:54:55.750Z"
+      "maj": "2026-12-27T16:56:35.208Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11155,18 +11160,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8976182686343204,
-      "cote": 1.1140593222567186,
-      "coteRouge": 9.767367543612568,
+      "pNo": 0.8979718837659758,
+      "cote": 1.1136206133828286,
+      "coteRouge": 9.801219868710282,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8201857525966165,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
