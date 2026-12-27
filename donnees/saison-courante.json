@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-27T10:05:38.165Z",
+ "misAJour": "2026-12-27T11:54:57.685Z",
  "ligues": [
   {
    "il": 0,
@@ -10451,7 +10451,7 @@
      "homeCourt": "Aston Villa",
      "awayCourt": "Leeds",
      "statut": "termine",
-     "score": null,
+     "score": "2-0",
      "homeEq": "Aston Villa",
      "awayEq": "Leeds United",
      "homePromu": false,
@@ -10522,7 +10522,7 @@
      "homeCourt": "Everton",
      "awayCourt": "Sunderland",
      "statut": "termine",
-     "score": null,
+     "score": "0-2",
      "homeEq": "Everton",
      "awayEq": "Sunderland",
      "homePromu": false,
@@ -10593,7 +10593,7 @@
      "homeCourt": "Fulham",
      "awayCourt": "Brighton",
      "statut": "termine",
-     "score": null,
+     "score": "0-4",
      "homeEq": "Fulham",
      "awayEq": "Brighton",
      "homePromu": false,
@@ -10664,7 +10664,7 @@
      "homeCourt": "Ipswich",
      "awayCourt": "Brentford",
      "statut": "termine",
-     "score": null,
+     "score": "0-0",
      "homeEq": "Ipswich Town",
      "awayEq": "Brentford",
      "homePromu": false,
@@ -10735,7 +10735,7 @@
      "homeCourt": "Spurs",
      "awayCourt": "Bournemouth",
      "statut": "termine",
-     "score": null,
+     "score": "1-0",
      "homeEq": "Tottenham",
      "awayEq": "Bournemouth",
      "homePromu": false,
@@ -10806,7 +10806,7 @@
      "homeCourt": "Hull",
      "awayCourt": "Liverpool",
      "statut": "termine",
-     "score": null,
+     "score": "1-1",
      "homeEq": null,
      "awayEq": "Liverpool",
      "homePromu": true,
@@ -10877,7 +10877,7 @@
      "homeCourt": "Newcastle",
      "awayCourt": "Man City",
      "statut": "termine",
-     "score": null,
+     "score": "1-2",
      "homeEq": "Newcastle",
      "awayEq": "Manchester City",
      "homePromu": false,
@@ -10977,30 +10977,30 @@
      },
      "cotes": {
       "source": "Unibet",
-      "coteNon": 1.18,
+      "coteNon": 1.15,
       "sourceNon": "Unibet",
-      "coteOui": 4.1,
+      "coteOui": 4.4,
       "sourceOui": "Unibet",
-      "marge": 0.09136006614303449,
+      "marge": 0.09683794466403173,
       "parSite": [
        {
         "source": "Unibet",
-        "coteNon": 1.18,
-        "coteOui": 4.1,
+        "coteNon": 1.15,
+        "coteOui": 4.4,
         "lu": null
        }
       ],
-      "maj": "2026-12-27T10:05:35.822Z"
+      "maj": "2026-12-27T11:54:54.714Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
-      "cote": 1.18,
+      "cote": 1.15,
       "coteEquitable": 1.1568066465429752,
-      "edge": 0.020049464209370038,
-      "interessant": true,
+      "edge": -0.005883996745105424,
+      "interessant": false,
       "source": "Unibet",
-      "edgeNon": 0.020049464209370038,
-      "edgeOui": -0.4442396637783199
+      "edgeNon": -0.005883996745105424,
+      "edgeOui": -0.40357427332307494
      },
      "resultat": null,
      "fige": false,
@@ -11045,18 +11045,18 @@
       "source": "Unibet",
       "coteNon": 1.13,
       "sourceNon": "Unibet",
-      "coteOui": 4.9,
+      "coteOui": 4.8,
       "sourceOui": "Unibet",
-      "marge": 0.08903738486545065,
+      "marge": 0.09328908554572268,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.13,
-        "coteOui": 4.9,
+        "coteOui": 4.8,
         "lu": null
        }
       ],
-      "maj": "2026-12-27T10:05:36.238Z"
+      "maj": "2026-12-27T11:54:55.230Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11066,7 +11066,7 @@
       "interessant": false,
       "source": "Unibet",
       "edgeNon": 0.009594591641546968,
-      "edgeOui": -0.4778880522509561
+      "edgeOui": -0.48854339812338565
      },
      "resultat": null,
      "fige": false,
@@ -11122,7 +11122,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-27T10:05:36.655Z"
+      "maj": "2026-12-27T11:54:55.750Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11401,18 +11401,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8862939939809386,
-      "cote": 1.1282937792552692,
-      "coteRouge": 8.79461019704062,
+      "pNo": 0.8866870659655138,
+      "cote": 1.1277936020315122,
+      "coteRouge": 8.825117878384965,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.917231623014224,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -11442,18 +11442,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8983570771859335,
-      "cote": 1.1131431202528719,
-      "coteRouge": 9.838363285059023,
+      "pNo": 0.898004487380286,
+      "cote": 1.1135801814501636,
+      "coteRouge": 9.804352900587485,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8227666493242656,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -11483,18 +11483,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.902778723959929,
-      "cote": 1.1076911467448212,
-      "coteRouge": 10.285814388898135,
+      "pNo": 0.9021037948255441,
+      "cote": 1.1085198906555844,
+      "coteRouge": 10.214900549188304,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7815444252095053,
-       "classement": 1.0129417298682177,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -11524,18 +11524,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8601282825339038,
-      "cote": 1.1626172750116293,
-      "coteRouge": 7.149408172830882,
+      "pNo": 0.8596422359471855,
+      "cote": 1.1632746254006041,
+      "coteRouge": 7.124650401410747,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.1480258464127686,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -11565,18 +11565,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9007346474600035,
-      "cote": 1.1102048786731102,
-      "coteRouge": 10.074008447177732,
+      "pNo": 0.9003897057758982,
+      "cote": 1.11063020110638,
+      "coteRouge": 10.039123042345544,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8147407669946866,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -11647,18 +11647,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9032579458301904,
-      "cote": 1.1071034632093864,
-      "coteRouge": 10.336766244850637,
+      "pNo": 0.9029204836953365,
+      "cote": 1.1075172377387554,
+      "coteRouge": 10.300834182792093,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8192657701972548,
-       "classement": 0.9615399000761847,
+       "classement": 0.9648940081754125,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 18
+      "gap": 17
      },
      "derby": {
       "est": false,
@@ -11729,18 +11729,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9024716850060467,
-      "cote": 1.1080680054724374,
-      "coteRouge": 10.253432555068743,
+      "pNo": 0.9028098510051306,
+      "cote": 1.1076529558097579,
+      "coteRouge": 10.289108622035233,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8060602217673545,
-       "classement": 0.9852354885322006,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -11852,18 +11852,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8772625526647226,
-      "cote": 1.1399095937270514,
-      "coteRouge": 8.14747268833396,
+      "pNo": 0.8785315864110477,
+      "cote": 1.1382630009754933,
+      "coteRouge": 8.232592905872535,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9900855017727634,
-       "classement": 1.0094416067507448,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -11893,18 +11893,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.873084918679398,
-      "cote": 1.14536396014327,
-      "coteRouge": 7.879284239466274,
+      "pNo": 0.8726452430485468,
+      "cote": 1.1459410430137051,
+      "coteRouge": 7.852082041828982,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0167237855843987,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -11934,18 +11934,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8979770531857989,
-      "cote": 1.1136142025592404,
-      "coteRouge": 9.801716488557698,
+      "pNo": 0.897622376151447,
+      "cote": 1.1140542243248177,
+      "coteRouge": 9.767759422501328,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8402853729236,
-       "classement": 0.9886620759693807,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -11975,18 +11975,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9074721668489705,
-      "cote": 1.1019621719884978,
-      "coteRouge": 10.807558827923048,
+      "pNo": 0.9077921670494336,
+      "cote": 1.1015737261208878,
+      "coteRouge": 10.845065630553426,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7489829408995672,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -12016,18 +12016,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8704835078976139,
-      "cote": 1.1487868419416625,
-      "coteRouge": 7.721024433007915,
+      "pNo": 0.8709320121135005,
+      "cote": 1.1481952507099709,
+      "coteRouge": 7.747854571649363,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0593520171374726,
-       "classement": 0.9955465943072397,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -12057,18 +12057,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8898756881886013,
-      "cote": 1.1237524670839854,
-      "coteRouge": 9.080646984769556,
+      "pNo": 0.8906369054206263,
+      "cote": 1.1227920086331074,
+      "coteRouge": 9.143852447172835,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8976200585457017,
-       "classement": 0.999004568245194,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -12098,18 +12098,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.88932159860492,
-      "cote": 1.1244526182302346,
-      "coteRouge": 9.035186516928253,
+      "pNo": 0.8897042044180087,
+      "cote": 1.123969061890789,
+      "coteRouge": 9.066528735056119,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8928088611890099,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -12139,18 +12139,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9016160092297082,
-      "cote": 1.1091196138524047,
-      "coteRouge": 10.164255303841179,
+      "pNo": 0.9012736893456792,
+      "cote": 1.1095408773399296,
+      "coteRouge": 10.129012148558743,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8159615170756148,
-       "classement": 0.9818193201780877,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 12
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -12180,18 +12180,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8716126765172845,
-      "cote": 1.14729859597237,
-      "coteRouge": 7.788930969766867,
+      "pNo": 0.8720572705215976,
+      "cote": 1.1467136778779183,
+      "coteRouge": 7.815997079918536,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0501162276598603,
-       "classement": 0.9955465943072397,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -12221,18 +12221,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.876963641555479,
-      "cote": 1.1402981293800165,
-      "coteRouge": 8.127678782454502,
+      "pNo": 0.8773891530802354,
+      "cote": 1.1397451136583086,
+      "coteRouge": 8.15588526726669,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9959396048423005,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -12262,18 +12262,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8794925309248064,
-      "cote": 1.1370193206171715,
-      "coteRouge": 8.29824082834256,
+      "pNo": 0.8786555749124422,
+      "cote": 1.1381023788526576,
+      "coteRouge": 8.241004885708062,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9720969482179038,
-       "classement": 1.0094416067507448,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -12303,18 +12303,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9147910266690421,
-      "cote": 1.0931458342362876,
-      "coteRouge": 11.735853172598697,
+      "pNo": 0.9150854581141862,
+      "cote": 1.0927941113399466,
+      "coteRouge": 11.776545898872289,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.6849796752018323,
-       "classement": 1.0129417298682177,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -12344,18 +12344,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.899290239169829,
-      "cote": 1.1119880506243904,
-      "coteRouge": 9.929524127123297,
+      "pNo": 0.8989398269393629,
+      "cote": 1.11242151035261,
+      "coteRouge": 9.895094869865208,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8352506194140126,
-       "classement": 0.9818193201780877,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 12
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -12385,18 +12385,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8840886449505833,
-      "cote": 1.1311082952048273,
-      "coteRouge": 8.62728245713,
+      "pNo": 0.8844888137340201,
+      "cote": 1.1305965485061702,
+      "coteRouge": 8.657170204255083,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9253665471089072,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -12426,18 +12426,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8628443635971472,
-      "cote": 1.1589575619768309,
-      "coteRouge": 7.290987277130963,
+      "pNo": 0.8623683754978815,
+      "cote": 1.1595972538100763,
+      "coteRouge": 7.265771973683325,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.1140835721519837,
-       "classement": 1.0024730473395107,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -12467,18 +12467,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9040993621610653,
-      "cote": 1.1060731174610097,
-      "coteRouge": 10.42745932179828,
+      "pNo": 0.9037662568014805,
+      "cote": 1.1064807880071783,
+      "coteRouge": 10.391365510298307,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7843984383018505,
-       "classement": 0.9955465943072397,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -12508,18 +12508,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9081069964883638,
-      "cote": 1.1011918241649774,
-      "coteRouge": 10.882221298527611,
+      "pNo": 0.9084260280456886,
+      "cote": 1.1008050948862793,
+      "coteRouge": 10.92013351237976,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7674437616272478,
-       "classement": 0.975018154342315,
+       "classement": 0.9716331136067556,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 14
+      "gap": 15
      },
      "derby": {
       "est": false,
@@ -12590,18 +12590,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8960684938773479,
-      "cote": 1.1159861180621735,
-      "coteRouge": 9.621721432766263,
+      "pNo": 0.8957073375641307,
+      "cote": 1.1164360925293886,
+      "coteRouge": 9.588402258067875,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8530391808074629,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -12631,18 +12631,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.894382560950004,
-      "cote": 1.1180897790961064,
-      "coteRouge": 9.468133378301582,
+      "pNo": 0.89511449302118,
+      "cote": 1.117175520893212,
+      "coteRouge": 9.534205714445696,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8790022568439758,
-       "classement": 0.9784135493194693,
+       "classement": 0.9716331136067556,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 13
+      "gap": 15
      },
      "derby": {
       "est": false,
@@ -12672,18 +12672,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8698755693595345,
-      "cote": 1.1495897059579137,
-      "coteRouge": 7.684951973107995,
+      "pNo": 0.8689702367891294,
+      "cote": 1.1507874006076773,
+      "coteRouge": 7.6318538284364195,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0643245183699863,
-       "classement": 0.9955465943072397,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -12713,18 +12713,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8915937763309075,
-      "cote": 1.1215870125464609,
-      "coteRouge": 9.224562632607489,
+      "pNo": 0.8908398752836819,
+      "cote": 1.1225361905601237,
+      "coteRouge": 9.160854319274264,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8836159721317521,
-       "classement": 0.999004568245194,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -12754,18 +12754,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8849642665555391,
-      "cote": 1.1299891281398327,
-      "coteRouge": 8.692951051446968,
+      "pNo": 0.8853617615131383,
+      "cote": 1.1294818044670665,
+      "coteRouge": 8.723092863247427,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9247516576140113,
-       "classement": 1.0129417298682177,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -12795,18 +12795,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8910157829193885,
-      "cote": 1.1223145753081136,
-      "coteRouge": 9.175640535733153,
+      "pNo": 0.8917700875505807,
+      "cote": 1.1213652643885978,
+      "coteRouge": 9.239589845065662,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8976200585457017,
-       "classement": 0.9886620759693807,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -12877,18 +12877,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.911408978962718,
-      "cote": 1.0972022693238201,
-      "coteRouge": 11.287825654240594,
+      "pNo": 0.9117156296544379,
+      "cote": 1.0968332311896682,
+      "coteRouge": 11.32703326858204,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7221028325361806,
-       "classement": 0.999004568245194,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -12959,18 +12959,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8823651754813213,
-      "cote": 1.1333176192663204,
-      "coteRouge": 8.500884020456159,
+      "pNo": 0.8831779575198514,
+      "cote": 1.1322746355765143,
+      "coteRouge": 8.56002838822073,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9555205235919518,
-       "classement": 1.0024730473395107,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -13000,18 +13000,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8918887920466895,
-      "cote": 1.121216018092591,
-      "coteRouge": 9.249734777099755,
+      "pNo": 0.8915132739728584,
+      "cote": 1.1216882902300391,
+      "coteRouge": 9.217717564357287,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.884272144507829,
-       "classement": 0.9955465943072397,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -13041,18 +13041,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8778648088362632,
-      "cote": 1.1391275626205415,
-      "coteRouge": 8.187648379404266,
+      "pNo": 0.8774416923187832,
+      "cote": 1.1396768682798015,
+      "coteRouge": 8.159381594930911,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9784318192995642,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -13164,18 +13164,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8799267492426941,
-      "cote": 1.136458234575374,
-      "coteRouge": 8.328249578427897,
+      "pNo": 0.8795102263508305,
+      "cote": 1.1369964442017835,
+      "coteRouge": 8.299459528504915,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9719542046206187,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -13246,18 +13246,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8862847938696358,
-      "cote": 1.1283054915495827,
-      "coteRouge": 8.79389867045213,
+      "pNo": 0.8866792533463044,
+      "cote": 1.1278035391332617,
+      "coteRouge": 8.824509452412684,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9431131160895792,
-       "classement": 0.9818193201780877,
+       "classement": 0.9784135493194693,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 12
+      "gap": 13
      },
      "derby": {
       "est": false,
@@ -13287,18 +13287,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8897737027132064,
-      "cote": 1.1238812711037403,
-      "coteRouge": 9.072245231989772,
+      "pNo": 0.8901549116535531,
+      "cote": 1.1233999688238516,
+      "coteRouge": 9.10372976209952,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8922462949237893,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -13369,18 +13369,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8752000682258329,
-      "cote": 1.1425958889915948,
-      "coteRouge": 8.012824893282467,
+      "pNo": 0.8747669596502641,
+      "cote": 1.1431616031769245,
+      "coteRouge": 7.985113171470716,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0137210357648565,
-       "classement": 1.0024730473395107,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -13451,18 +13451,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8918706717764794,
-      "cote": 1.1212387980066016,
-      "coteRouge": 9.248184710191115,
+      "pNo": 0.8926187403233697,
+      "cote": 1.1202991320098536,
+      "coteRouge": 9.312611930716933,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8874936678027189,
-       "classement": 0.9920991040501275,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -13574,18 +13574,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.896317749166997,
-      "cote": 1.1156757756156912,
-      "coteRouge": 9.644852344213298,
+      "pNo": 0.8959566869733029,
+      "cote": 1.1161253825541204,
+      "coteRouge": 9.611381749670004,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8659015763173296,
-       "classement": 0.975018154342315,
+       "classement": 0.9784135493194693,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 14
+      "gap": 13
      },
      "derby": {
       "est": false,
@@ -13697,18 +13697,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8808900359965781,
-      "cote": 1.1352154742772962,
-      "coteRouge": 8.395603242490035,
+      "pNo": 0.8804766740170306,
+      "cote": 1.1357484298109386,
+      "coteRouge": 8.366567712000311,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9675027410908962,
-       "classement": 1.0024730473395107,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -13779,18 +13779,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8953489821211753,
-      "cote": 1.1168829361160333,
-      "coteRouge": 9.555568787280206,
+      "pNo": 0.8949856405717476,
+      "cote": 1.117336362359027,
+      "coteRouge": 9.522507259430714,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8530073990940003,
-       "classement": 0.999004568245194,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -13820,18 +13820,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8885775272345462,
-      "cote": 1.1253942051767005,
-      "coteRouge": 8.974850182198136,
+      "pNo": 0.8889635392429813,
+      "cote": 1.1249055285794674,
+      "coteRouge": 9.006050743893054,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9145228279403208,
-       "classement": 0.9920991040501275,
+       "classement": 0.9886620759693807,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 10
      },
      "derby": {
       "est": false,
@@ -13902,18 +13902,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8949817279019578,
-      "cote": 1.1173412471159931,
-      "coteRouge": 9.522152479012677,
+      "pNo": 0.8946172700565851,
+      "cote": 1.1177964404116068,
+      "coteRouge": 9.48922086699546,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8530391808074629,
-       "classement": 1.0024730473395107,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -14025,18 +14025,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8772625526647226,
-      "cote": 1.1399095937270514,
-      "coteRouge": 8.14747268833396,
+      "pNo": 0.8785315864110477,
+      "cote": 1.1382630009754933,
+      "coteRouge": 8.232592905872535,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9900855017727634,
-       "classement": 1.0094416067507448,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -14189,18 +14189,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9024716850060467,
-      "cote": 1.1080680054724374,
-      "coteRouge": 10.253432555068743,
+      "pNo": 0.9028098510051306,
+      "cote": 1.1076529558097579,
+      "coteRouge": 10.289108622035233,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8060602217673545,
-       "classement": 0.9852354885322006,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -14230,18 +14230,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9007346474600035,
-      "cote": 1.1102048786731102,
-      "coteRouge": 10.074008447177732,
+      "pNo": 0.9003897057758982,
+      "cote": 1.11063020110638,
+      "coteRouge": 10.039123042345544,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8147407669946866,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -14312,18 +14312,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.873084918679398,
-      "cote": 1.14536396014327,
-      "coteRouge": 7.879284239466274,
+      "pNo": 0.8726452430485468,
+      "cote": 1.1459410430137051,
+      "coteRouge": 7.852082041828982,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0167237855843987,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -14353,18 +14353,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8979770531857989,
-      "cote": 1.1136142025592404,
-      "coteRouge": 9.801716488557698,
+      "pNo": 0.897622376151447,
+      "cote": 1.1140542243248177,
+      "coteRouge": 9.767759422501328,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8402853729236,
-       "classement": 0.9886620759693807,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -14394,18 +14394,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9032579458301904,
-      "cote": 1.1071034632093864,
-      "coteRouge": 10.336766244850637,
+      "pNo": 0.9029204836953365,
+      "cote": 1.1075172377387554,
+      "coteRouge": 10.300834182792093,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8192657701972548,
-       "classement": 0.9615399000761847,
+       "classement": 0.9648940081754125,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 18
+      "gap": 17
      },
      "derby": {
       "est": false,
@@ -14558,18 +14558,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8601282825339038,
-      "cote": 1.1626172750116293,
-      "coteRouge": 7.149408172830882,
+      "pNo": 0.8596422359471855,
+      "cote": 1.1632746254006041,
+      "coteRouge": 7.124650401410747,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.1480258464127686,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -14599,18 +14599,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9007269316817547,
-      "cote": 1.1102143888746523,
-      "coteRouge": 10.073225467296357,
+      "pNo": 0.9003830170855918,
+      "cote": 1.110638451663442,
+      "coteRouge": 10.038448974701518,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7952820797721905,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -14640,18 +14640,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8830908562688945,
-      "cote": 1.1323863143879134,
-      "coteRouge": 8.553650878668906,
+      "pNo": 0.8826858445004948,
+      "cote": 1.1329058987752232,
+      "coteRouge": 8.524120518467337,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.936565662227764,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -14681,18 +14681,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9116417282959892,
-      "cote": 1.0969221449188895,
-      "coteRouge": 11.317559530248346,
+      "pNo": 0.9119474410720371,
+      "cote": 1.0965544229439945,
+      "coteRouge": 11.356853363206792,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7177138435641601,
-       "classement": 1.0024730473395107,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -14722,18 +14722,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9004209553560812,
-      "cote": 1.1105916561043818,
-      "coteRouge": 10.04227348812057,
+      "pNo": 0.9000755249510368,
+      "cote": 1.1110178782546043,
+      "coteRouge": 10.007558203433124,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8060602217673545,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -14804,18 +14804,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8731832380055354,
-      "cote": 1.145234993612716,
-      "coteRouge": 7.885392942327679,
+      "pNo": 0.8727425566767956,
+      "cote": 1.145813266867347,
+      "coteRouge": 7.858086520410689,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0408746182966646,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -14845,18 +14845,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9017632003192161,
-      "cote": 1.1089385768303797,
-      "coteRouge": 10.179484706845654,
+      "pNo": 0.9014213925757935,
+      "cote": 1.1093590725005096,
+      "coteRouge": 10.14418874570594,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8147407669946866,
-       "classement": 0.9818193201780877,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 12
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -14886,18 +14886,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9043467919765895,
-      "cote": 1.105770495203887,
-      "coteRouge": 10.454432430068175,
+      "pNo": 0.9040146902396412,
+      "cote": 1.1061767146006383,
+      "coteRouge": 10.41826090363874,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7796665129958231,
-       "classement": 0.999004568245194,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -14968,18 +14968,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.887869275684865,
-      "cote": 1.1262919298887126,
-      "coteRouge": 8.91816231552714,
+      "pNo": 0.8886426814990882,
+      "cote": 1.1253116925613549,
+      "coteRouge": 8.980101294301658,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.898285478130157,
-       "classement": 1.0164524437418814,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -15050,18 +15050,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.879960479825511,
-      "cote": 1.1364146719387807,
-      "coteRouge": 8.330589780319043,
+      "pNo": 0.8795421014816065,
+      "cote": 1.136955238771947,
+      "coteRouge": 8.301655701284739,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0095080598097486,
-       "classement": 0.9682584054476936,
+       "classement": 0.9716331136067556,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 16
+      "gap": 15
      },
      "derby": {
       "est": false,
@@ -15132,18 +15132,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8938153675003089,
-      "cote": 1.1187992916217726,
-      "coteRouge": 9.417558609555943,
+      "pNo": 0.8934465412757053,
+      "cote": 1.119261146360422,
+      "coteRouge": 9.384960488119711,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.868514139022737,
-       "classement": 0.9955465943072397,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -15173,18 +15173,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8670531857437515,
-      "cote": 1.1533317868409743,
-      "coteRouge": 7.521804908183421,
+      "pNo": 0.8679705684915511,
+      "cote": 1.1521127977160601,
+      "coteRouge": 7.574068816133676,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0687356282847935,
-       "classement": 1.0129417298682177,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -15296,18 +15296,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9115162489105246,
-      "cote": 1.0970731472919262,
-      "coteRouge": 11.30151002514341,
+      "pNo": 0.9118238309492405,
+      "cote": 1.096703075811218,
+      "coteRouge": 11.340932711925142,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.746725068744279,
-       "classement": 0.9648940081754125,
+       "classement": 0.9615399000761847,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 17
+      "gap": 18
      },
      "derby": {
       "est": false,
@@ -15337,18 +15337,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8883550394063349,
-      "cote": 1.125676059279491,
-      "coteRouge": 8.956964960017562,
+      "pNo": 0.8875766005395515,
+      "cote": 1.126663320542821,
+      "coteRouge": 8.894945401040003,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.929166368828862,
-       "classement": 0.9784135493194693,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 13
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -15419,18 +15419,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8639782781042193,
-      "cote": 1.1574365066147794,
-      "coteRouge": 7.351766953561993,
+      "pNo": 0.864448698482517,
+      "cote": 1.1568066465429752,
+      "coteRouge": 7.3772806959808,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.101051930238478,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -15460,18 +15460,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.898324432148309,
-      "cote": 1.113183571784347,
-      "coteRouge": 9.835204475657807,
+      "pNo": 0.8976182686343204,
+      "cote": 1.1140593222567186,
+      "coteRouge": 9.767367543612568,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8201857525966165,
-       "classement": 1.0094416067507448,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -15501,18 +15501,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.902778723959929,
-      "cote": 1.1076911467448212,
-      "coteRouge": 10.285814388898135,
+      "pNo": 0.9021037948255441,
+      "cote": 1.1085198906555844,
+      "coteRouge": 10.214900549188304,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7815444252095053,
-       "classement": 1.0129417298682177,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -15583,18 +15583,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8983570771859335,
-      "cote": 1.1131431202528719,
-      "coteRouge": 9.838363285059023,
+      "pNo": 0.898004487380286,
+      "cote": 1.1135801814501636,
+      "coteRouge": 9.804352900587485,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8227666493242656,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -15624,18 +15624,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8862939939809386,
-      "cote": 1.1282937792552692,
-      "coteRouge": 8.79461019704062,
+      "pNo": 0.8866870659655138,
+      "cote": 1.1277936020315122,
+      "coteRouge": 8.825117878384965,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.917231623014224,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -15706,18 +15706,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8872111543266112,
-      "cote": 1.1271273981659924,
-      "coteRouge": 8.866124961468053,
+      "pNo": 0.8876007144754781,
+      "cote": 1.1266327118618236,
+      "coteRouge": 8.896853706261611,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9035577249882534,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -15788,18 +15788,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.906318351546308,
-      "cote": 1.1033650574258569,
-      "coteRouge": 10.674449227847571,
+      "pNo": 0.9066434555872653,
+      "cote": 1.1029694129896568,
+      "coteRouge": 10.711621839588902,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7796665129958231,
-       "classement": 0.9784135493194693,
+       "classement": 0.975018154342315,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 13
+      "gap": 14
      },
      "derby": {
       "est": false,
@@ -15829,18 +15829,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8895645696750227,
-      "cote": 1.1241454910522366,
-      "coteRouge": 9.055065000944984,
+      "pNo": 0.8899458335450089,
+      "cote": 1.123663893134486,
+      "coteRouge": 9.086434727657224,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8816500574490067,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -15870,18 +15870,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8936005416333989,
-      "cote": 1.1190682563510035,
-      "coteRouge": 9.39854408426106,
+      "pNo": 0.8939680335479864,
+      "cote": 1.118608230353823,
+      "coteRouge": 9.431118119011451,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8523719873869693,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -15911,18 +15911,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.899554584661852,
-      "cote": 1.111661278871594,
-      "coteRouge": 9.95565598124628,
+      "pNo": 0.8992046461738998,
+      "cote": 1.1120938979296677,
+      "coteRouge": 9.92109221348909,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8417916766106847,
-       "classement": 0.9716331136067556,
+       "classement": 0.975018154342315,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 15
+      "gap": 14
      },
      "derby": {
       "est": false,
@@ -15993,18 +15993,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8906112918686088,
-      "cote": 1.1228242995907682,
-      "coteRouge": 9.141711398573785,
+      "pNo": 0.8898495669219461,
+      "cote": 1.1237854544999917,
+      "coteRouge": 9.07849358423664,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9009515435112131,
-       "classement": 0.9886620759693807,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -16034,18 +16034,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8796007995899011,
-      "cote": 1.1368793667152564,
-      "coteRouge": 8.305702999636546,
+      "pNo": 0.8800164620721,
+      "cote": 1.136342378920259,
+      "coteRouge": 8.33447668963484,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9611948053809519,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -16075,18 +16075,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9052501529900148,
-      "cote": 1.104667032308174,
-      "coteRouge": 10.554106751165675,
+      "pNo": 0.9049200571057501,
+      "cote": 1.1050699917055091,
+      "coteRouge": 10.51746529877729,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7940594630888,
-       "classement": 0.9716331136067556,
+       "classement": 0.975018154342315,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 15
+      "gap": 14
      },
      "derby": {
       "est": false,
@@ -16157,18 +16157,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8833440318474017,
-      "cote": 1.132061760703389,
-      "coteRouge": 8.572214656792312,
+      "pNo": 0.8837486923472032,
+      "cote": 1.1315433999048279,
+      "coteRouge": 8.60205377634685,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9675027410908962,
-       "classement": 0.9818193201780877,
+       "classement": 0.9784135493194693,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 12
+      "gap": 13
      },
      "derby": {
       "est": false,
@@ -16198,18 +16198,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8756793558573867,
-      "cote": 1.1419705093091863,
-      "coteRouge": 8.043716366630619,
+      "pNo": 0.8761087455576736,
+      "cote": 1.1414108180868179,
+      "coteRouge": 8.07159475865601,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9959396048423005,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -16280,18 +16280,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8620823049931394,
-      "cote": 1.1599820506789758,
-      "coteRouge": 7.2507012240181075,
+      "pNo": 0.862558447785205,
+      "cote": 1.159341726427588,
+      "coteRouge": 7.275820040486664,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.101051930238478,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -16444,18 +16444,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8933942635430154,
-      "cote": 1.1193266408877627,
-      "coteRouge": 9.380358254956572,
+      "pNo": 0.8941308415772076,
+      "cote": 1.118404548305306,
+      "coteRouge": 9.445621509585093,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8659337873293557,
-       "classement": 1.0024730473395107,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -16485,18 +16485,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8957583007567256,
-      "cote": 1.1163725741142587,
-      "coteRouge": 9.593089975118753,
+      "pNo": 0.896119435693771,
+      "cote": 1.115922677456276,
+      "coteRouge": 9.626439812668947,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.85558515454901,
-       "classement": 0.9920991040501275,
+       "classement": 0.9886620759693807,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 10
      },
      "derby": {
       "est": false,
@@ -16526,18 +16526,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.883640090077137,
-      "cote": 1.131682470306101,
-      "coteRouge": 8.594025215926317,
+      "pNo": 0.8828319399520411,
+      "cote": 1.1327184198323452,
+      "coteRouge": 8.534749142306215,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9386398552636235,
-       "classement": 1.0094416067507448,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -16608,18 +16608,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9060768592443078,
-      "cote": 1.1036591320012594,
-      "coteRouge": 10.647003411024617,
+      "pNo": 0.906402938975289,
+      "cote": 1.103262089077651,
+      "coteRouge": 10.68409615699349,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7843984383018505,
-       "classement": 0.975018154342315,
+       "classement": 0.9716331136067556,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 14
+      "gap": 15
      },
      "derby": {
       "est": false,
@@ -16649,18 +16649,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8907049165950441,
-      "cote": 1.122706276083852,
-      "coteRouge": 9.149542402514477,
+      "pNo": 0.8910827403955839,
+      "cote": 1.1222302426776483,
+      "coteRouge": 9.18128131052844,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8816500574490067,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -16690,18 +16690,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9039407041211841,
-      "cote": 1.1062672534170317,
-      "coteRouge": 10.410236623653324,
+      "pNo": 0.9036070476720067,
+      "cote": 1.1066757420455426,
+      "coteRouge": 10.374202427137321,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7856961472797189,
-       "classement": 0.9955465943072397,
+       "classement": 0.999004568245194,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 7
      },
      "derby": {
       "est": false,
@@ -16731,18 +16731,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9079920717382608,
-      "cote": 1.101331202248935,
-      "coteRouge": 10.868628594214771,
+      "pNo": 0.9083101353148888,
+      "cote": 1.1009455483542794,
+      "coteRouge": 10.906330851662629,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.742199856668468,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -16772,18 +16772,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8903508297477141,
-      "cote": 1.123152769210487,
-      "coteRouge": 9.119996053769977,
+      "pNo": 0.8907310231429283,
+      "cote": 1.122673370544026,
+      "coteRouge": 9.15172841151465,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9062376859032557,
-       "classement": 0.9852354885322006,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -16854,18 +16854,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8820185177761546,
-      "cote": 1.133763044478152,
-      "coteRouge": 8.475906397774416,
+      "pNo": 0.881198385034946,
+      "cote": 1.1348182395503854,
+      "coteRouge": 8.417393991606545,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9583363441051665,
-       "classement": 1.0024730473395107,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -16895,18 +16895,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9063767238845233,
-      "cote": 1.103293998674446,
-      "coteRouge": 10.681104544628209,
+      "pNo": 0.9057259140062761,
+      "cote": 1.1040867712139575,
+      "coteRouge": 10.60736881677721,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7604802589733918,
-       "classement": 1.0024730473395107,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -17018,18 +17018,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8738968004035055,
-      "cote": 1.1442998756126224,
-      "coteRouge": 7.930012903715399,
+      "pNo": 0.8734597444117512,
+      "cote": 1.1448724527922804,
+      "coteRouge": 7.9026235196957,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0137210357648565,
-       "classement": 1.0129417298682177,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17059,18 +17059,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8826858445004948,
-      "cote": 1.1329058987752232,
-      "coteRouge": 8.524120518467337,
+      "pNo": 0.8830908562688945,
+      "cote": 1.1323863143879134,
+      "coteRouge": 8.553650878668906,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.936565662227764,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17100,18 +17100,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.885326467684238,
-      "cote": 1.1295268316282414,
-      "coteRouge": 8.720408099459481,
+      "pNo": 0.8861187890715687,
+      "cote": 1.1285168674143005,
+      "coteRouge": 8.781079792244663,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9314666306413117,
-       "classement": 1.0024730473395107,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -17141,18 +17141,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8815170421555958,
-      "cote": 1.1344080172910496,
-      "coteRouge": 8.44003237421903,
+      "pNo": 0.8819260890611246,
+      "cote": 1.1338818665230481,
+      "coteRouge": 8.469271425401336,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.94589667720633,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17182,18 +17182,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9117458114352768,
-      "cote": 1.096796922407346,
-      "coteRouge": 11.330906966150701,
+      "pNo": 0.9120524673337476,
+      "cote": 1.0964281505902334,
+      "coteRouge": 11.370415629450896,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.742199856668468,
-       "classement": 0.9682584054476936,
+       "classement": 0.9648940081754125,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 16
+      "gap": 17
      },
      "derby": {
       "est": false,
@@ -17223,18 +17223,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8853575279283821,
-      "cote": 1.1294872054003606,
-      "coteRouge": 8.722770731734512,
+      "pNo": 0.8845613058600821,
+      "cote": 1.1305038931447198,
+      "coteRouge": 8.662606654125401,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9247858086492389,
-       "classement": 1.0094416067507448,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17305,18 +17305,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8954948312967843,
-      "cote": 1.1167010294764959,
-      "coteRouge": 9.568904700205794,
+      "pNo": 0.8958570340219649,
+      "cote": 1.1162495376192823,
+      "coteRouge": 9.602184752553631,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.860729545639844,
-       "classement": 0.9886620759693807,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 10
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -17346,18 +17346,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8895309348929057,
-      "cote": 1.1241879970373307,
-      "coteRouge": 9.052307983511486,
+      "pNo": 0.8906750884882294,
+      "cote": 1.1227438747583378,
+      "coteRouge": 9.147046049905413,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9035577249882534,
-       "classement": 0.9955465943072397,
+       "classement": 0.9852354885322006,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 11
      },
      "derby": {
       "est": false,
@@ -17387,18 +17387,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8930085247714541,
-      "cote": 1.1198101387172401,
-      "coteRouge": 9.346539038403638,
+      "pNo": 0.8926364151091746,
+      "cote": 1.1202769493531073,
+      "coteRouge": 9.314145024282375,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.884272144507829,
-       "classement": 0.9852354885322006,
+       "classement": 0.9886620759693807,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 10
      },
      "derby": {
       "est": false,
@@ -17510,18 +17510,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9112602823935766,
-      "cote": 1.097381307317964,
-      "coteRouge": 11.268911226821565,
+      "pNo": 0.9115666446548232,
+      "cote": 1.0970124958649219,
+      "coteRouge": 11.30795044581038,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7084445353767667,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17551,18 +17551,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8922329098784897,
-      "cote": 1.120783585685252,
-      "coteRouge": 9.279270683401332,
+      "pNo": 0.8918595691939852,
+      "cote": 1.1212527560855194,
+      "coteRouge": 9.247235215789246,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8633281615521508,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -17592,18 +17592,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8915262378261719,
-      "cote": 1.1216719795463588,
-      "coteRouge": 9.21881918686945,
+      "pNo": 0.8907705583911433,
+      "cote": 1.1226235427068227,
+      "coteRouge": 9.15504085044152,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8965230743420122,
-       "classement": 0.9852354885322006,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -17633,18 +17633,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8875882286441337,
-      "cote": 1.1266485603663141,
-      "coteRouge": 8.895865512467203,
+      "pNo": 0.8871986252211278,
+      "cote": 1.1271433155689994,
+      "coteRouge": 8.865140180785287,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9036580963501482,
-       "classement": 1.0129417298682177,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -17715,18 +17715,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8582374075893687,
-      "cote": 1.1651787619101996,
-      "coteRouge": 7.054047072611283,
+      "pNo": 0.8577443661552442,
+      "cote": 1.165848520209352,
+      "coteRouge": 7.029598568245841,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8453473295190631,
-       "classement": 0.9852354885322006,
+       "classement": 0.9886620759693807,
        "derby": 1.386
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 10
      },
      "derby": {
       "est": true,
@@ -17797,18 +17797,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8880452346541823,
-      "cote": 1.1260687642667375,
-      "coteRouge": 8.932178964522807,
+      "pNo": 0.887656874029933,
+      "cote": 1.126561432978075,
+      "coteRouge": 8.901301182116319,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9062376859032557,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -17838,18 +17838,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.895853157500903,
-      "cote": 1.1162543678359387,
-      "coteRouge": 9.601827343048546,
+      "pNo": 0.8969332069987341,
+      "cote": 1.1149102209585282,
+      "coteRouge": 9.702446063182716,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8607615846372069,
-       "classement": 0.9852354885322006,
+       "classement": 0.975018154342315,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 14
      },
      "derby": {
       "est": false,
@@ -17920,18 +17920,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8726347789906858,
-      "cote": 1.145954784379129,
-      "coteRouge": 7.851436931333631,
+      "pNo": 0.8735132625915015,
+      "cote": 1.1448023090493704,
+      "coteRouge": 7.905967222242633,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0203298797032936,
-       "classement": 1.0164524437418814,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -17961,18 +17961,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8974461373389467,
-      "cote": 1.1142730002327936,
-      "coteRouge": 9.750973527979738,
+      "pNo": 0.8967307805797412,
+      "cote": 1.1151618988181655,
+      "coteRouge": 9.683427507381985,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8564778505692956,
-       "classement": 0.975018154342315,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 14
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -18043,18 +18043,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9077137142567289,
-      "cote": 1.1016689340414325,
-      "coteRouge": 10.83584621426714,
+      "pNo": 0.9080327400914778,
+      "cote": 1.1012818765755705,
+      "coteRouge": 10.873434752700888,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7444452814573822,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -18084,18 +18084,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8527131293383488,
-      "cote": 1.1727273400562468,
-      "coteRouge": 6.789471427478483,
+      "pNo": 0.8516883901671822,
+      "cote": 1.174138348655551,
+      "coteRouge": 6.7425604855023575,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.869192618304174,
-       "classement": 0.9955465943072397,
+       "classement": 1.0024730473395107,
        "derby": 1.386
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 6
      },
      "derby": {
       "est": true,
@@ -18125,18 +18125,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.879017270965019,
-      "cote": 1.1376340750417355,
-      "coteRouge": 8.265642608465708,
+      "pNo": 0.8785968625825054,
+      "cote": 1.138178432666659,
+      "coteRouge": 8.237019415413364,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9929905946523957,
-       "classement": 0.9920991040501275,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 9
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -18166,18 +18166,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8918595691939852,
-      "cote": 1.1212527560855194,
-      "coteRouge": 9.247235215789246,
+      "pNo": 0.8922329098784897,
+      "cote": 1.120783585685252,
+      "coteRouge": 9.279270683401332,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8633281615521508,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -18207,18 +18207,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.882349215930657,
-      "cote": 1.1333381182248243,
-      "coteRouge": 8.499730859512189,
+      "pNo": 0.8819396839774705,
+      "cote": 1.1338643879704877,
+      "coteRouge": 8.470246681443486,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9791498984127259,
-       "classement": 0.9784135493194693,
+       "classement": 0.9818193201780877,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 13
+      "gap": 12
      },
      "derby": {
       "est": false,
@@ -18248,18 +18248,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8856820939451564,
-      "cote": 1.1290732948496556,
-      "coteRouge": 8.747536011727275,
+      "pNo": 0.8860774533911553,
+      "cote": 1.128569512939129,
+      "coteRouge": 8.777893663433627,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9253665471089072,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -18289,18 +18289,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8794462676759189,
-      "cote": 1.1370791334900585,
-      "coteRouge": 8.295056326516123,
+      "pNo": 0.8790286298525845,
+      "cote": 1.1376193744311864,
+      "coteRouge": 8.266418730162362,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.965762664448385,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -18330,18 +18330,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9145641185917428,
-      "cote": 1.0934170493587836,
-      "coteRouge": 11.704684068529456,
+      "pNo": 0.9148594631617866,
+      "cote": 1.0930640609476396,
+      "coteRouge": 11.745286524328941,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.6891851619043727,
-       "classement": 1.0094416067507448,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -18453,18 +18453,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8949348721799508,
-      "cote": 1.117399747273367,
-      "coteRouge": 9.517905900355016,
+      "pNo": 0.8952982316234731,
+      "cote": 1.1169462472707756,
+      "coteRouge": 9.550937061576795,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8504682941424083,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -18494,18 +18494,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.7953179989779597,
-      "cote": 1.2573586933592238,
-      "coteRouge": 4.885627436739391,
+      "pNo": 0.7946089131310548,
+      "cote": 1.2584807236299778,
+      "coteRouge": 4.868760447419387,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.183058377274524,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1.386
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": true,
@@ -18576,18 +18576,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8956886652426491,
-      "cote": 1.1164593667478109,
-      "coteRouge": 9.586685879594972,
+      "pNo": 0.8967657752694207,
+      "cote": 1.115118381608134,
+      "coteRouge": 9.686710028673147,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8327589616011208,
-       "classement": 1.0199737696929203,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -18658,18 +18658,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8752992379293865,
-      "cote": 1.1424664350966494,
-      "coteRouge": 8.019197183684701,
+      "pNo": 0.8761597198326276,
+      "cote": 1.1413444117141445,
+      "coteRouge": 8.074917132361797,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0024470916787371,
-       "classement": 1.0129417298682177,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -18699,18 +18699,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8475137914111748,
-      "cote": 1.1799218020215625,
-      "coteRouge": 6.557970122376587,
+      "pNo": 0.848043411537396,
+      "cote": 1.1791849171814515,
+      "coteRouge": 6.580826867181853,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9220231902905619,
-       "classement": 0.9716331136067556,
+       "classement": 0.9682584054476936,
        "derby": 1.386
       },
       "classementApplique": true,
-      "gap": 15
+      "gap": 16
      },
      "derby": {
       "est": true,
@@ -18740,18 +18740,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8868645859434937,
-      "cote": 1.1275678562992193,
-      "coteRouge": 8.838965308427147,
+      "pNo": 0.8872563639274921,
+      "cote": 1.1270699660844827,
+      "coteRouge": 8.869680230615215,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9253665471089072,
-       "classement": 0.9955465943072397,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -18781,18 +18781,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9035036478519325,
-      "cote": 1.1068023935237963,
-      "coteRouge": 10.363086041486456,
+      "pNo": 0.9031671838867702,
+      "cote": 1.1072147193131074,
+      "coteRouge": 10.327077535684463,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8143443774040963,
-       "classement": 0.9648940081754125,
+       "classement": 0.9682584054476936,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 17
+      "gap": 16
      },
      "derby": {
       "est": false,
@@ -18822,18 +18822,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9039129846815748,
-      "cote": 1.1063011782625007,
-      "coteRouge": 10.407233450701682,
+      "pNo": 0.904244858562969,
+      "cote": 1.1058951461324376,
+      "coteRouge": 10.443303461230897,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7697584317286087,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -18863,18 +18863,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9048190251122014,
-      "cote": 1.1051933837001227,
-      "coteRouge": 10.506301297909811,
+      "pNo": 0.9044874272356639,
+      "cote": 1.1055985632174523,
+      "coteRouge": 10.469825815155874,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7976725683547436,
-       "classement": 0.9716331136067556,
+       "classement": 0.975018154342315,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 15
+      "gap": 14
      },
      "derby": {
       "est": false,
@@ -18904,18 +18904,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8724431960586634,
-      "cote": 1.1462064287022757,
-      "coteRouge": 7.839644527781521,
+      "pNo": 0.8715568905587208,
+      "cote": 1.1473720313988218,
+      "coteRouge": 7.785548048080955,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.0325311519160847,
-       "classement": 1.0059520530361246,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -18945,18 +18945,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8492274128935368,
-      "cote": 1.1775408857713885,
-      "coteRouge": 6.6325054122330735,
+      "pNo": 0.8497479355181952,
+      "cote": 1.176819569900076,
+      "coteRouge": 6.655482594857109,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.2036776575504873,
-       "classement": 1.0199737696929203,
+       "classement": 1.0164524437418814,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 1
+      "gap": 2
      },
      "derby": {
       "est": false,
@@ -18986,18 +18986,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8892709219127983,
-      "cote": 1.1245166971714609,
-      "coteRouge": 9.03105143901295,
+      "pNo": 0.8885022189717484,
+      "cote": 1.1254895920882295,
+      "coteRouge": 8.968788354152245,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8901312265431695,
-       "classement": 1.0129417298682177,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 3
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -19109,18 +19109,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8844888137340201,
-      "cote": 1.1305965485061702,
-      "coteRouge": 8.657170204255083,
+      "pNo": 0.8840886449505833,
+      "cote": 1.1311082952048273,
+      "coteRouge": 8.62728245713,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9253665471089072,
-       "classement": 1.0164524437418814,
+       "classement": 1.0199737696929203,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 1
      },
      "derby": {
       "est": false,
@@ -19150,18 +19150,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8995457228447605,
-      "cote": 1.111672230331504,
-      "coteRouge": 9.95477771896786,
+      "pNo": 0.8988459109281678,
+      "cote": 1.1125377418331672,
+      "coteRouge": 9.885907818218534,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.830242959967594,
-       "classement": 0.9852354885322006,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 11
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -19191,18 +19191,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.906620200699145,
-      "cote": 1.1029977042523922,
-      "coteRouge": 10.708954265131338,
+      "pNo": 0.9059713679662242,
+      "cote": 1.103787642036477,
+      "coteRouge": 10.635058474963166,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7558793318633723,
-       "classement": 1.0059520530361246,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -19273,18 +19273,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8852672160398591,
-      "cote": 1.1296024317644844,
-      "coteRouge": 8.715904604453845,
+      "pNo": 0.8848690447273784,
+      "cote": 1.1301107276366444,
+      "coteRouge": 8.685761337010309,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9319479180703718,
-       "classement": 1.0024730473395107,
+       "classement": 1.0059520530361246,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 6
+      "gap": 5
      },
      "derby": {
       "est": false,
@@ -19314,18 +19314,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8807318015665822,
-      "cote": 1.1354194298664726,
-      "coteRouge": 8.384464703374016,
+      "pNo": 0.881144816843249,
+      "cote": 1.1348872295277823,
+      "coteRouge": 8.413600260757324,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9755283249249294,
-       "classement": 0.9955465943072397,
+       "classement": 0.9920991040501275,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 8
+      "gap": 9
      },
      "derby": {
       "est": false,
@@ -19396,18 +19396,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8798385552102108,
-      "cote": 1.1365721518774319,
-      "coteRouge": 8.322136952908673,
+      "pNo": 0.880254124073235,
+      "cote": 1.1360355750140199,
+      "coteRouge": 8.351018289862331,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.9726681068440856,
-       "classement": 1.0059520530361246,
+       "classement": 1.0024730473395107,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 6
      },
      "derby": {
       "est": false,
@@ -19437,18 +19437,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8694416572452217,
-      "cote": 1.1501634315158595,
-      "coteRouge": 7.659410949158981,
+      "pNo": 0.8689889611500747,
+      "cote": 1.1507626042528054,
+      "coteRouge": 7.63294458832215,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 1.053174276501609,
-       "classement": 1.0094416067507448,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 4
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -19478,18 +19478,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8885529080482486,
-      "cote": 1.1254253865383779,
-      "coteRouge": 8.972867595620425,
+      "pNo": 0.8889378339287494,
+      "cote": 1.1249380573446854,
+      "coteRouge": 9.003966295403078,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.8928088611890099,
-       "classement": 1.0164524437418814,
+       "classement": 1.0129417298682177,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 2
+      "gap": 3
      },
      "derby": {
       "est": false,
@@ -19601,18 +19601,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8806916395555713,
-      "cote": 1.1354712081797846,
-      "coteRouge": 8.381642294596602,
+      "pNo": 0.8802777699967612,
+      "cote": 1.1360050589527886,
+      "coteRouge": 8.352667670598414,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.965762664448385,
-       "classement": 1.0059520530361246,
+       "classement": 1.0094416067507448,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 5
+      "gap": 4
      },
      "derby": {
       "est": false,
@@ -19642,18 +19642,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.8915132739728584,
-      "cote": 1.1216882902300391,
-      "coteRouge": 9.217717564357287,
+      "pNo": 0.8918887920466895,
+      "cote": 1.121216018092591,
+      "coteRouge": 9.249734777099755,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.884272144507829,
-       "classement": 0.999004568245194,
+       "classement": 0.9955465943072397,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 7
+      "gap": 8
      },
      "derby": {
       "est": false,
@@ -19724,18 +19724,18 @@
      "arbitreConnu": false,
      "arbitreActif": true,
      "prediction": {
-      "pNo": 0.9054929607759631,
-      "cote": 1.1043708160282648,
-      "coteRouge": 10.581222395819804,
+      "pNo": 0.9051638502616021,
+      "cote": 1.1047723566412746,
+      "coteRouge": 10.54450231012608,
       "pBase": 0.8771929824561403,
       "facteurs": {
        "arbitre": 1,
        "equipes": 0.7892748621843074,
-       "classement": 0.975018154342315,
+       "classement": 0.9784135493194693,
        "derby": 1
       },
       "classementApplique": true,
-      "gap": 14
+      "gap": 13
      },
      "derby": {
       "est": false,
