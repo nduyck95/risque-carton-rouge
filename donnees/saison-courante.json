@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-28T14:33:48.057Z",
+ "misAJour": "2026-12-28T20:45:40.883Z",
  "ligues": [
   {
    "il": 0,
@@ -11203,7 +11203,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:44.038Z"
+      "maj": "2026-12-28T20:45:35.702Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11269,7 +11269,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:44.468Z"
+      "maj": "2026-12-28T20:45:36.293Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11324,18 +11324,18 @@
       "source": "Unibet",
       "coteNon": 1.14,
       "sourceNon": "Unibet",
-      "coteOui": 4.6,
+      "coteOui": 4.7,
       "sourceOui": "Unibet",
-      "marge": 0.09458428680396658,
+      "marge": 0.08995893990294901,
       "parSite": [
        {
         "source": "Unibet",
         "coteNon": 1.14,
-        "coteOui": 4.6,
+        "coteOui": 4.7,
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:44.894Z"
+      "maj": "2026-12-28T20:45:36.846Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11345,7 +11345,7 @@
       "interessant": true,
       "source": "Unibet",
       "edgeNon": 0.03354613826569519,
-      "edgeOui": -0.5704493298440336
+      "edgeOui": -0.5611112717971647
      },
      "resultat": null,
      "fige": false,
@@ -11401,7 +11401,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:45.306Z"
+      "maj": "2026-12-28T20:45:37.359Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11467,7 +11467,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:45.825Z"
+      "maj": "2026-12-28T20:45:37.900Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11533,7 +11533,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:46.237Z"
+      "maj": "2026-12-28T20:45:38.560Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11599,7 +11599,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:46.641Z"
+      "maj": "2026-12-28T20:45:39.111Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11665,7 +11665,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:47.067Z"
+      "maj": "2026-12-28T20:45:39.639Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11731,7 +11731,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:47.506Z"
+      "maj": "2026-12-28T20:45:40.193Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
@@ -11797,7 +11797,7 @@
         "lu": null
        }
       ],
-      "maj": "2026-12-28T14:33:47.936Z"
+      "maj": "2026-12-28T20:45:40.763Z"
      },
      "valueBet": {
       "mise": "Pas de rouge",
