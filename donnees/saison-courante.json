@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-27T21:24:26.329Z",
+ "misAJour": "2026-12-28T01:39:31.928Z",
  "ligues": [
   {
    "il": 0,
@@ -11147,8 +11147,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-28T01:39:31.808Z"
      },
      "fige": true,
      "majArbitre": null
