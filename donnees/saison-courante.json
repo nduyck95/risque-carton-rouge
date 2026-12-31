@@ -1,6 +1,6 @@
 {
  "saison": "2026-2027",
- "misAJour": "2026-12-30T22:27:06.726Z",
+ "misAJour": "2026-12-31T03:01:40.769Z",
  "ligues": [
   {
    "il": 0,
@@ -11431,8 +11431,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:39.008Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11502,8 +11502,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:39.286Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11573,8 +11573,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:39.519Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11644,8 +11644,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:39.782Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11715,8 +11715,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:40.033Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11786,8 +11786,8 @@
      "resultat": {
       "termine": true,
       "aRouge": true,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:40.425Z"
      },
      "fige": true,
      "majArbitre": null
@@ -11857,8 +11857,8 @@
      "resultat": {
       "termine": true,
       "aRouge": false,
-      "confirme": false,
-      "confirmeLe": null
+      "confirme": true,
+      "confirmeLe": "2026-12-31T03:01:40.648Z"
      },
      "fige": true,
      "majArbitre": null
