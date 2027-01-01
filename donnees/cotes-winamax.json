@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T20:40:03.694Z",
+ "maj": "2027-01-01T21:10:03.999Z",
  "ligues": {
   "0": [
    {
@@ -47,8 +47,8 @@
     "home": "Liverpool",
     "away": "Coventry City",
     "start": "2027-01-02T15:00:00.000Z",
-    "coteNon": 1.04,
-    "coteOui": 7
+    "coteNon": 1.05,
+    "coteOui": 6.75
    },
    {
     "id": 72221570,
@@ -81,8 +81,8 @@
     "home": "Levante",
     "away": "Valencia",
     "start": "2027-01-02T15:15:00.000Z",
-    "coteNon": 1.23,
-    "coteOui": 3.45
+    "coteNon": 1.24,
+    "coteOui": 3.35
    },
    {
     "id": 72478818,
