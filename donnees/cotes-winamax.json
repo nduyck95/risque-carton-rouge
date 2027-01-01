@@ -1,14 +1,54 @@
 {
- "maj": "2027-01-01T11:40:04.117Z",
+ "maj": "2027-01-01T20:10:05.259Z",
  "ligues": {
   "0": [
+   {
+    "id": 72221556,
+    "home": "Arsenal",
+    "away": "Ipswich",
+    "start": "2027-01-02T15:00:00.000Z",
+    "coteNon": 1.04,
+    "coteOui": 7
+   },
    {
     "id": 72221558,
     "home": "Bournemouth",
     "away": "Aston Villa",
     "start": "2027-01-02T17:30:00.000Z",
+    "coteNon": 1.1,
+    "coteOui": 5.1
+   },
+   {
+    "id": 72221560,
+    "home": "Brentford",
+    "away": "Crystal Palace",
+    "start": "2027-01-02T15:00:00.000Z",
+    "coteNon": 1.07,
+    "coteOui": 5.9
+   },
+   {
+    "id": 72221562,
+    "home": "Brighton",
+    "away": "Manchester United",
+    "start": "2027-01-02T12:30:00.000Z",
     "coteNon": 1.08,
-    "coteOui": 4.9
+    "coteOui": 5.6
+   },
+   {
+    "id": 72221564,
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "start": "2027-01-03T14:00:00.000Z",
+    "coteNon": 1.08,
+    "coteOui": 5
+   },
+   {
+    "id": 72221568,
+    "home": "Liverpool",
+    "away": "Coventry City",
+    "start": "2027-01-02T15:00:00.000Z",
+    "coteNon": 1.04,
+    "coteOui": 7
    },
    {
     "id": 72221570,
@@ -19,15 +59,40 @@
     "coteOui": 4.8
    },
    {
+    "id": 72221572,
+    "home": "Nottingham Forest",
+    "away": "Fulham",
+    "start": "2027-01-02T15:00:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 6.25
+   },
+   {
     "id": 72221574,
     "home": "Sunderland",
     "away": "Hull City",
     "start": "2027-01-02T15:00:00.000Z",
-    "coteNon": 1.05,
+    "coteNon": 1.07,
     "coteOui": 5.8
    }
   ],
-  "1": [],
+  "1": [
+   {
+    "id": 72478812,
+    "home": "Levante",
+    "away": "Valencia",
+    "start": "2027-01-02T15:15:00.000Z",
+    "coteNon": 1.24,
+    "coteOui": 3.35
+   },
+   {
+    "id": 72478818,
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "start": "2027-01-02T13:00:00.000Z",
+    "coteNon": 1.06,
+    "coteOui": 6.25
+   }
+  ],
   "2": [
    {
     "id": 71945508,
@@ -36,6 +101,14 @@
     "start": "2027-01-03T19:45:00.000Z",
     "coteNon": 1.14,
     "coteOui": 4
+   },
+   {
+    "id": 71945510,
+    "home": "Cagliari",
+    "away": "Génova",
+    "start": "2027-01-02T11:30:00.000Z",
+    "coteNon": 1.04,
+    "coteOui": 7
    },
    {
     "id": 71945512,
@@ -50,8 +123,8 @@
     "home": "Fiorentina",
     "away": "Lazio",
     "start": "2027-01-02T14:00:00.000Z",
-    "coteNon": 1.18,
-    "coteOui": 3.6
+    "coteNon": 1.2,
+    "coteOui": 3.7
    },
    {
     "id": 71945516,
@@ -66,8 +139,8 @@
     "home": "Monza",
     "away": "AC Milan",
     "start": "2027-01-02T19:45:00.000Z",
-    "coteNon": 1.11,
-    "coteOui": 4.5
+    "coteNon": 1.12,
+    "coteOui": 4.8
    },
    {
     "id": 71945520,
@@ -82,15 +155,15 @@
     "home": "Roma",
     "away": "Frosinone",
     "start": "2027-01-02T17:00:00.000Z",
-    "coteNon": 1.12,
-    "coteOui": 4.4
+    "coteNon": 1.16,
+    "coteOui": 4.2
    },
    {
     "id": 71945524,
     "home": "Torino",
     "away": "Venecia",
     "start": "2027-01-02T14:00:00.000Z",
-    "coteNon": 1.04,
+    "coteNon": 1.06,
     "coteOui": 6
    },
    {
